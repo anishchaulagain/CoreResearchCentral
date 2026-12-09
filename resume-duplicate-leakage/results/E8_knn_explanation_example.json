@@ -1,0 +1,42 @@
+{
+ "query_true_field": "Data Science",
+ "predicted": "Data Science",
+ "neighbours": [
+  {
+   "field": "Data Science",
+   "cosine_similarity": 0.493
+  },
+  {
+   "field": "Data Science",
+   "cosine_similarity": 0.421
+  },
+  {
+   "field": "Java Developer",
+   "cosine_similarity": 0.336
+  },
+  {
+   "field": "Data Science",
+   "cosine_similarity": 0.327
+  },
+  {
+   "field": "DevOps",
+   "cosine_similarity": 0.283
+  },
+  {
+   "field": "DotNet Developer",
+   "cosine_similarity": 0.259
+  },
+  {
+   "field": "ETL Developer",
+   "cosine_similarity": 0.251
+  },
+  {
+   "field": "Python Developer",
+   "cosine_similarity": 0.246
+  },
+  {
+   "field": "Python Developer",
+   "cosine_similarity": 0.237
+  }
+ ]
+}

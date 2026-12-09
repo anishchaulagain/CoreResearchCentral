@@ -1,0 +1,90 @@
+{
+ "overlap": {
+  "Djinni": {
+   "shared_fields": [
+    "Business Analyst",
+    "Data Science",
+    "Designing",
+    "DevOps",
+    "DotNet Developer",
+    "Human Resources",
+    "Java Developer",
+    "Network Security Engineer",
+    "PMO",
+    "Python Developer",
+    "SQL Developer",
+    "Sales",
+    "Testing"
+   ],
+   "external_docs": 5200,
+   "benchmark_docs": 3563,
+   "exact_overlap": 0,
+   "near_overlap_cos_ge_0.90": 0
+  },
+  "JT-2020": {
+   "shared_fields": [
+    "Database",
+    "Java Developer",
+    "Network Security Engineer",
+    "PMO",
+    "Python Developer",
+    "Web Designing"
+   ],
+   "external_docs": 2400,
+   "benchmark_docs": 1329,
+   "exact_overlap": 0,
+   "near_overlap_cos_ge_0.90": 0
+  }
+ },
+ "per_field_cap": 400,
+ "djinni_map": {
+  "Java": "Java Developer",
+  "Python": "Python Developer",
+  ".NET": "DotNet Developer",
+  "QA": "Testing",
+  "QA Automation": "Testing",
+  "DevOps": "DevOps",
+  "Data Science": "Data Science",
+  "Business Analyst": "Business Analyst",
+  "HR": "Human Resources",
+  "Recruiter": "Human Resources",
+  "Sales": "Sales",
+  "SQL": "SQL Developer",
+  "Design": "Designing",
+  "Project Manager": "PMO",
+  "Security": "Network Security Engineer"
+ },
+ "jt_map": {
+  "Java_Developer": "Java Developer",
+  "Python_Developer": "Python Developer",
+  "Database_Administrator": "Database",
+  "Security_Analyst": "Network Security Engineer",
+  "Project_manager": "PMO",
+  "Web_Developer": "Web Designing"
+ },
+ "external_label_counts": {
+  "Djinni": {
+   "Business Analyst": 400,
+   "Data Science": 400,
+   "Designing": 400,
+   "DevOps": 400,
+   "DotNet Developer": 400,
+   "Human Resources": 400,
+   "Java Developer": 400,
+   "Network Security Engineer": 400,
+   "PMO": 400,
+   "Python Developer": 400,
+   "SQL Developer": 400,
+   "Sales": 400,
+   "Testing": 400
+  },
+  "JT-2020": {
+   "Database": 400,
+   "Java Developer": 400,
+   "Network Security Engineer": 400,
+   "PMO": 400,
+   "Python Developer": 400,
+   "Web Designing": 400
+  }
+ }
+}

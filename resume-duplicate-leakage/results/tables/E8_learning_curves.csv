@@ -1,0 +1,19 @@
+fraction,n_train,model,train_macro_f1,test_macro_f1
+0.1,1057,kNN (tuned),1.0,0.5246
+0.1,1057,Linear SVM,1.0,0.6213
+0.1,1057,all-MiniLM-L6-v2 + LR,0.8433,0.5608
+0.2,2115,kNN (tuned),1.0,0.6011
+0.2,2115,Linear SVM,1.0,0.7092
+0.2,2115,all-MiniLM-L6-v2 + LR,0.8482,0.6421
+0.4,4231,kNN (tuned),1.0,0.633
+0.4,4231,Linear SVM,1.0,0.7528
+0.4,4231,all-MiniLM-L6-v2 + LR,0.8021,0.6578
+0.6,6347,kNN (tuned),1.0,0.6367
+0.6,6347,Linear SVM,1.0,0.7693
+0.6,6347,all-MiniLM-L6-v2 + LR,0.7927,0.6801
+0.8,8463,kNN (tuned),1.0,0.641
+0.8,8463,Linear SVM,1.0,0.7897
+0.8,8463,all-MiniLM-L6-v2 + LR,0.7792,0.6837
+1.0,10579,kNN (tuned),1.0,0.6588
+1.0,10579,Linear SVM,1.0,0.8032
+1.0,10579,all-MiniLM-L6-v2 + LR,0.7769,0.688

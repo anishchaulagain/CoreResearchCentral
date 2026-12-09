@@ -1,0 +1,93 @@
+source,raw_label,benchmark_field,status,raw_records,benchmark_documents
+kaggle,Advocate,Advocate,kept,20,8
+kaggle,Arts,Arts,kept,36,6
+kaggle,Automation Testing,Testing,kept,26,7
+kaggle,Blockchain,Blockchain,kept,40,5
+kaggle,Business Analyst,Business Analyst,kept,28,6
+kaggle,Civil Engineer,Civil Engineer,kept,24,6
+kaggle,Data Science,Data Science,kept,40,10
+kaggle,Database,Database,kept,33,11
+kaggle,DevOps Engineer,DevOps,kept,55,7
+kaggle,DotNet Developer,DotNet Developer,kept,28,7
+kaggle,ETL Developer,ETL Developer,kept,40,5
+kaggle,Electrical Engineering,Electrical Engineering,kept,30,5
+kaggle,HR,Human Resources,kept,44,6
+kaggle,Hadoop,Hadoop,dropped: fewer than 20 unique résumés after de-duplication,42,0
+kaggle,Health and fitness,Health and Fitness,kept,30,6
+kaggle,Java Developer,Java Developer,kept,84,12
+kaggle,Mechanical Engineer,Mechanical Engineer,kept,40,5
+kaggle,Network Security Engineer,Network Security Engineer,kept,25,5
+kaggle,Operations Manager,Operations Manager,kept,40,4
+kaggle,PMO,PMO,kept,30,3
+kaggle,Python Developer,Python Developer,kept,48,6
+kaggle,SAP Developer,SAP Developer,kept,24,6
+kaggle,Sales,Sales,kept,40,5
+kaggle,Testing,Testing,kept,70,7
+kaggle,Web Designing,Web Designing,kept,45,4
+livecareer,ACCOUNTANT,Accountant,kept,118,118
+livecareer,ADVOCATE,Advocate,kept,118,117
+livecareer,AGRICULTURE,Agriculture,kept,63,62
+livecareer,APPAREL,Apparel,kept,97,97
+livecareer,ARTS,Arts,kept,103,103
+livecareer,AUTOMOBILE,Automobile,kept,36,36
+livecareer,AVIATION,Aviation,kept,117,115
+livecareer,BANKING,Banking,kept,115,115
+livecareer,BPO,BPO,kept,22,22
+livecareer,BUSINESS-DEVELOPMENT,Business Development,kept,120,118
+livecareer,CHEF,Food and Beverages,kept,118,116
+livecareer,CONSTRUCTION,Building and Construction,kept,112,112
+livecareer,CONSULTANT,Consultant,kept,115,115
+livecareer,DESIGNER,Designing,kept,107,105
+livecareer,DIGITAL-MEDIA,Digital Media,kept,96,96
+livecareer,ENGINEERING,Engineering,kept,118,114
+livecareer,FINANCE,Finance,kept,118,116
+livecareer,FITNESS,Health and Fitness,kept,117,117
+livecareer,HEALTHCARE,Healthcare,kept,115,114
+livecareer,HR,Human Resources,kept,110,109
+livecareer,INFORMATION-TECHNOLOGY,Information Technology,kept,120,118
+livecareer,PUBLIC-RELATIONS,Public Relations,kept,111,111
+livecareer,SALES,Sales,kept,116,115
+livecareer,TEACHER,Education,kept,102,102
+resumeatlas,Accountant,Accountant,kept,350,302
+resumeatlas,Advocate,Advocate,kept,291,270
+resumeatlas,Agriculture,Agriculture,kept,293,198
+resumeatlas,Apparel,Apparel,kept,320,286
+resumeatlas,Architecture,Architecture,kept,344,259
+resumeatlas,Arts,Arts,kept,332,234
+resumeatlas,Automobile,Automobile,kept,313,263
+resumeatlas,Aviation,Aviation,kept,340,294
+resumeatlas,BPO,BPO,kept,203,170
+resumeatlas,Banking,Banking,kept,314,242
+resumeatlas,Blockchain,Blockchain,kept,47,36
+resumeatlas,Building and Construction,Building and Construction,kept,345,310
+resumeatlas,Business Analyst,Business Analyst,kept,340,289
+resumeatlas,Civil Engineer,Civil Engineer,kept,364,262
+resumeatlas,Consultant,Consultant,kept,368,296
+resumeatlas,Data Science,Data Science,kept,299,239
+resumeatlas,Database,Database,kept,257,185
+resumeatlas,Designing,Designing,kept,258,225
+resumeatlas,DevOps,DevOps,kept,289,196
+resumeatlas,Digital Media,Digital Media,kept,358,325
+resumeatlas,DotNet Developer,DotNet Developer,kept,329,232
+resumeatlas,ETL Developer,ETL Developer,kept,294,206
+resumeatlas,Education,Education,kept,410,363
+resumeatlas,Electrical Engineering,Electrical Engineering,kept,384,305
+resumeatlas,Finance,Finance,kept,339,295
+resumeatlas,Food and Beverages,Food and Beverages,kept,162,120
+resumeatlas,Health and Fitness,Health and Fitness,kept,332,269
+resumeatlas,Human Resources,Human Resources,kept,360,288
+resumeatlas,Information Technology,Information Technology,kept,274,225
+resumeatlas,Java Developer,Java Developer,kept,348,244
+resumeatlas,Management,Management,kept,361,309
+resumeatlas,Mechanical Engineer,Mechanical Engineer,kept,384,299
+resumeatlas,Network Security Engineer,Network Security Engineer,kept,330,278
+resumeatlas,Operations Manager,Operations Manager,kept,345,295
+resumeatlas,PMO,PMO,kept,286,212
+resumeatlas,Public Relations,Public Relations,kept,337,250
+resumeatlas,Python Developer,Python Developer,kept,248,133
+resumeatlas,React Developer,React Developer,kept,182,93
+resumeatlas,SAP Developer,SAP Developer,kept,304,259
+resumeatlas,SQL Developer,SQL Developer,kept,338,201
+resumeatlas,Sales,Sales,kept,364,328
+resumeatlas,Testing,Testing,kept,344,288
+resumeatlas,Web Designing,Web Designing,kept,309,236

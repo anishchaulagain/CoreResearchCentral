@@ -1,0 +1,45 @@
+{
+ "per_corpus": {
+  "kaggle": {
+   "documents": 152,
+   "tokens": 63151,
+   "mean_tokens_per_doc": 415.5,
+   "vocabulary": 7368,
+   "MATTR_1000": 0.4363,
+   "docs_with_own_field_name": 0.9605
+  },
+  "livecareer": {
+   "documents": 2463,
+   "tokens": 2013093,
+   "mean_tokens_per_doc": 817.3,
+   "vocabulary": 40386,
+   "MATTR_1000": 0.467,
+   "docs_with_own_field_name": 0.8904
+  },
+  "resumeatlas": {
+   "documents": 10609,
+   "tokens": 5024183,
+   "mean_tokens_per_doc": 473.6,
+   "vocabulary": 123867,
+   "MATTR_1000": 0.6214,
+   "docs_with_own_field_name": 0.924
+  }
+ },
+ "correlations": {
+  "macro_f1_knn": {
+   "spearman_vs_JSD": 0.4780914437337575,
+   "spearman_vs_OOV": -0.4285714285714286,
+   "n_pairs": 6
+  },
+  "macro_f1_svm": {
+   "spearman_vs_JSD": 0.5976143046671969,
+   "spearman_vs_OOV": -0.08571428571428573,
+   "n_pairs": 6
+  },
+  "macro_f1_emb": {
+   "spearman_vs_JSD": 0.35856858280031817,
+   "spearman_vs_OOV": -0.028571428571428574,
+   "n_pairs": 6
+  }
+ }
+}

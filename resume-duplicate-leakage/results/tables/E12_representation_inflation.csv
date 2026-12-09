@@ -1,0 +1,4 @@
+model,clean_accuracy,dirty_accuracy,clean_macro_f1,dirty_macro_f1,inflation_accuracy_pp,inflation_macro_f1_pp
+all-MiniLM-L6-v2 + LR,0.6773,0.7089,0.676,0.6996,3.1682,2.3644
+bert-base-uncased (fine-tuned),0.8508,0.8662,0.8144,0.8565,1.5403,4.2076
+distilroberta-base (fine-tuned),0.8308,0.8511,0.802,0.8377,2.0331,3.5697

@@ -1,0 +1,5 @@
+model,clean_accuracy,dirty_accuracy,clean_macro_f1,dirty_macro_f1,clean_test_exact_seen_in_train,dirty_test_exact_seen_in_train,inflation_accuracy_pp,inflation_macro_f1_pp
+Linear SVM,0.8016,0.8328,0.7926,0.8163,0.0,0.1755,3.1167,2.372
+Multinomial NB,0.6619,0.7319,0.6258,0.7081,0.0,0.1755,6.9969,8.2298
+"kNN (2024: k=5, Euclid)",0.6105,0.6585,0.61,0.6501,0.0,0.1755,4.8041,4.0073
+"kNN (k=9, cosine)",0.652,0.7157,0.6485,0.705,0.0,0.1755,6.3747,5.6529

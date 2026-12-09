@@ -1,0 +1,26 @@
+{
+ "n_synthetic_test": 2594,
+ "fields": [
+  "Blockchain",
+  "Business Analyst",
+  "Data Science",
+  "Database",
+  "Designing",
+  "DevOps",
+  "Human Resources",
+  "Network Security Engineer",
+  "Testing"
+ ],
+ "kNN (tuned)": {
+  "accuracy": 0.9209714726291441,
+  "macro_f1_present_fields": 0.9086635135600597
+ },
+ "Linear SVM": {
+  "accuracy": 0.964148033924441,
+  "macro_f1_present_fields": 0.9723941950004341
+ },
+ "all-MiniLM-L6-v2 + LR": {
+  "accuracy": 0.9090208172706246,
+  "macro_f1_present_fields": 0.9051446996431246
+ }
+}

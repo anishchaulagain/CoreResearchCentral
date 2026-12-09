@@ -1,0 +1,110 @@
+{
+ "benchmark": {
+  "raw_records": 16784,
+  "clusters": 13412,
+  "label_conflict_clusters": 181,
+  "clean_records": 13224,
+  "fields": 46,
+  "dropped_small_fields": {
+   "Hadoop": 7
+  },
+  "clean_by_source": {
+   "resumeatlas": 10609,
+   "livecareer": 2463,
+   "kaggle": 152
+  },
+  "dirty_records_same_fields": 16742,
+  "imbalance_ratio": 11.34
+ },
+ "reproduction": {
+  "reproduced_test_accuracy": 0.8502,
+  "reproduced_train_accuracy": 0.9066,
+  "reproduced_weighted_f1": 0.8345,
+  "test_docs": 287,
+  "test_docs_with_exact_copy_in_train": 187,
+  "leak_rate": 0.6516,
+  "accuracy_on_leaked_test_docs": 0.9947,
+  "accuracy_on_unseen_test_docs": 0.58,
+  "unique_texts_in_original": 636,
+  "records_in_original": 1432,
+  "dedup_records": 625,
+  "honest_cv_accuracy_mean": 0.6784,
+  "honest_cv_accuracy_std": 0.0333,
+  "honest_cv_macro_f1_mean": 0.6625,
+  "honest_cv_macro_f1_std": 0.0844
+ },
+ "benchmark_macro_f1": {
+  "bert-base-uncased (fine-tuned)": {
+   "macro_f1": 0.8148,
+   "ci_low": 0.8084,
+   "ci_high": 0.8214
+  },
+  "distilroberta-base (fine-tuned)": {
+   "macro_f1": 0.8033,
+   "ci_low": 0.7961,
+   "ci_high": 0.81
+  },
+  "Linear SVM": {
+   "macro_f1": 0.7977,
+   "ci_low": 0.7899,
+   "ci_high": 0.8045
+  },
+  "Logistic regression": {
+   "macro_f1": 0.7745,
+   "ci_low": 0.7665,
+   "ci_high": 0.7816
+  },
+  "bge-small-en-v1.5 + LR": {
+   "macro_f1": 0.7237,
+   "ci_low": 0.7153,
+   "ci_high": 0.7314
+  },
+  "all-MiniLM-L6-v2 + LR": {
+   "macro_f1": 0.6772,
+   "ci_low": 0.6685,
+   "ci_high": 0.6843
+  },
+  "Multinomial NB": {
+   "macro_f1": 0.6637,
+   "ci_low": 0.6547,
+   "ci_high": 0.6727
+  },
+  "kNN (tuned)": {
+   "macro_f1": 0.6618,
+   "ci_low": 0.6529,
+   "ci_high": 0.6692
+  },
+  "bge-small-en-v1.5 + kNN": {
+   "macro_f1": 0.6311,
+   "ci_low": 0.6221,
+   "ci_high": 0.6398
+  },
+  "kNN (2024 config)": {
+   "macro_f1": 0.6115,
+   "ci_low": 0.6025,
+   "ci_high": 0.6193
+  },
+  "all-MiniLM-L6-v2 + kNN": {
+   "macro_f1": 0.6026,
+   "ci_low": 0.5927,
+   "ci_high": 0.6116
+  }
+ },
+ "best_model": "bert-base-uncased (fine-tuned)",
+ "best_sparse_model": "Linear SVM",
+ "settings": {
+  "QUICK": false,
+  "FOLDS": 5,
+  "NEAR_DUP_TH": 0.9,
+  "MIN_PER_CLASS": 20,
+  "EMB_MODELS": [
+   "sentence-transformers/all-MiniLM-L6-v2",
+   "BAAI/bge-small-en-v1.5"
+  ],
+  "FT_MODELS": [
+   "distilroberta-base",
+   "bert-base-uncased"
+  ],
+  "device": "cuda"
+ }
+}

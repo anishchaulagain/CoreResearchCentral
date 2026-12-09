@@ -1,0 +1,42 @@
+{
+ "pair_counts_by_band": {
+  "0.80-0.85": 537,
+  "0.85-0.90": 922,
+  "0.90-0.95": 894,
+  "0.95-1.01": 1429
+ },
+ "benchmark_by_threshold": [
+  {
+   "setting": "exact only",
+   "records": 14529,
+   "fields": 46,
+   "conflict_clusters_dropped": 169
+  },
+  {
+   "setting": "tau=0.80",
+   "records": 12833,
+   "fields": 46,
+   "conflict_clusters_dropped": 196
+  },
+  {
+   "setting": "tau=0.85",
+   "records": 13075,
+   "fields": 46,
+   "conflict_clusters_dropped": 188
+  },
+  {
+   "setting": "tau=0.90",
+   "records": 13300,
+   "fields": 46,
+   "conflict_clusters_dropped": 178
+  },
+  {
+   "setting": "tau=0.95",
+   "records": 13609,
+   "fields": 46,
+   "conflict_clusters_dropped": 175
+  }
+ ],
+ "size_matched_dirty_records": 13226,
+ "clean_records": 13224
+}

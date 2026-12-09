@@ -1,0 +1,53 @@
+model,length_quartile,median_tokens,accuracy,macro_f1
+Logistic_regression,Q1 (shortest),205,0.8931,0.835
+Logistic_regression,Q2,337,0.8037,0.7944
+Logistic_regression,Q3,592,0.7214,0.6899
+Logistic_regression,Q4 (longest),878,0.7061,0.6814
+all_MiniLM_L6_v2_kNN,Q1 (shortest),205,0.7113,0.6793
+all_MiniLM_L6_v2_kNN,Q2,337,0.6228,0.608
+all_MiniLM_L6_v2_kNN,Q3,592,0.5387,0.5231
+all_MiniLM_L6_v2_kNN,Q4 (longest),878,0.5659,0.5272
+bge_small_en_v1_5_LR,Q1 (shortest),205,0.8529,0.7982
+bge_small_en_v1_5_LR,Q2,337,0.7541,0.7502
+bge_small_en_v1_5_LR,Q3,592,0.644,0.6204
+bge_small_en_v1_5_LR,Q4 (longest),878,0.6559,0.6229
+Linear_SVM,Q1 (shortest),205,0.9043,0.8442
+Linear_SVM,Q2,337,0.8261,0.8215
+Linear_SVM,Q3,592,0.7577,0.7347
+Linear_SVM,Q4 (longest),878,0.7334,0.7077
+all_MiniLM_L6_v2_LR,Q1 (shortest),205,0.785,0.7333
+all_MiniLM_L6_v2_LR,Q2,337,0.6975,0.6974
+all_MiniLM_L6_v2_LR,Q3,592,0.5977,0.5883
+all_MiniLM_L6_v2_LR,Q4 (longest),878,0.6286,0.5981
+distilroberta_base_fine_tuned_,Q1 (shortest),205,0.9079,0.8615
+distilroberta_base_fine_tuned_,Q2,337,0.8627,0.8338
+distilroberta_base_fine_tuned_,Q3,592,0.8049,0.7553
+distilroberta_base_fine_tuned_,Q4 (longest),878,0.7473,0.695
+bert_base_uncased_fine_tuned_,Q1 (shortest),205,0.9239,0.8737
+bert_base_uncased_fine_tuned_,Q2,337,0.8811,0.8453
+bert_base_uncased_fine_tuned_,Q3,592,0.827,0.7744
+bert_base_uncased_fine_tuned_,Q4 (longest),878,0.771,0.7257
+Multinomial_NB,Q1 (shortest),205,0.775,0.7331
+Multinomial_NB,Q2,337,0.6803,0.6691
+Multinomial_NB,Q3,592,0.6283,0.597
+Multinomial_NB,Q4 (longest),878,0.6225,0.601
+kNN_2024_config_,Q1 (shortest),205,0.7608,0.7029
+kNN_2024_config_,Q2,337,0.6488,0.6274
+kNN_2024_config_,Q3,592,0.5508,0.5219
+kNN_2024_config_,Q4 (longest),878,0.5404,0.5067
+kNN_tuned_,Q1 (shortest),205,0.7693,0.7357
+kNN_tuned_,Q2,337,0.693,0.6871
+kNN_tuned_,Q3,592,0.6128,0.5872
+kNN_tuned_,Q4 (longest),878,0.5919,0.5667
+bge_small_en_v1_5_kNN,Q1 (shortest),205,0.7409,0.6858
+bge_small_en_v1_5_kNN,Q2,337,0.6694,0.655
+bge_small_en_v1_5_kNN,Q3,592,0.5789,0.5547
+bge_small_en_v1_5_kNN,Q4 (longest),878,0.5774,0.5331
+distilroberta-base (fine-tuned),Q1 (shortest),205,0.9079,0.8615
+distilroberta-base (fine-tuned),Q2,337,0.8627,0.8338
+distilroberta-base (fine-tuned),Q3,592,0.8049,0.7553
+distilroberta-base (fine-tuned),Q4 (longest),878,0.7473,0.695
+bert-base-uncased (fine-tuned),Q1 (shortest),205,0.9239,0.8737
+bert-base-uncased (fine-tuned),Q2,337,0.8811,0.8453
+bert-base-uncased (fine-tuned),Q3,592,0.827,0.7744
+bert-base-uncased (fine-tuned),Q4 (longest),878,0.771,0.7257

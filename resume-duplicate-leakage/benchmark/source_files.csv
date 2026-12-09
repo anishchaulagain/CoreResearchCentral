@@ -1,0 +1,6 @@
+corpus,file,bytes,md5,downloaded
+kaggle,kaggle_updated_962.csv,3107005,57d16b34db722a7ffc5842173803d9cc,2026-11-27
+livecareer,livecareer/part0.parquet,19980725,018efe8d84af84bd8f4235cf84f8754d,2026-11-27
+resumeatlas,resumeatlas/part0.parquet,23616823,2a55695d581ddcf19e60addccb6bbaa9,2026-11-27
+inferenceprince,inferenceprince/part0.parquet,103106339,b91daa7e5500d9eb18a4e8ddc964e7ad,2026-11-27
+synthetic_llm,azharali/part0.parquet,12728369,74e1380b8d591aaeb1a0c17323b0a56a,2026-11-27

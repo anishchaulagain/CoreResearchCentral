@@ -1,0 +1,31 @@
+field,source,support,f1_best,f1_original_knn
+ADVOCATE,LiveCareer,118,0.7252,0.6753
+AUTOMOBILE,LiveCareer,36,0.4,0.3438
+Advocate,Kaggle,10,0.9091,0.5263
+Arts,Kaggle,6,0.5,0.0
+Automation Testing,Kaggle,7,0.8571,0.7059
+BUSINESS-DEVELOPMENT,LiveCareer,31,0.7213,0.6364
+Blockchain,Kaggle,5,1.0,0.8889
+Business Analyst,Kaggle,6,0.9091,0.4
+CONSULTANT,LiveCareer,41,0.4776,0.1538
+Civil Engineer,Kaggle,6,0.9231,0.9231
+DESIGNER,LiveCareer,31,0.7931,0.6909
+DIGITAL-MEDIA,LiveCareer,51,0.7647,0.7018
+Data Science,Kaggle,10,0.7826,0.6667
+Database,Kaggle,11,0.9091,0.8333
+DevOps Engineer,Kaggle,7,0.6,0.25
+DotNet Developer,Kaggle,7,0.8235,0.7692
+ETL Developer,Kaggle,5,0.9091,0.9091
+Electrical Engineering,Kaggle,5,0.8333,0.9091
+HR,LiveCareer,44,0.8791,0.7475
+Hadoop,Kaggle,7,1.0,1.0
+Health and fitness,Kaggle,6,0.7273,0.8333
+INFORMATION-TECHNOLOGY,LiveCareer,31,0.7647,0.5974
+Java Developer,Kaggle,13,0.9286,0.8966
+Mechanical Engineer,Kaggle,5,0.8889,0.8
+Network Security Engineer,Kaggle,5,0.8889,0.6
+Python Developer,Kaggle,6,0.9231,0.75
+SAP Developer,Kaggle,6,0.8571,0.8
+Sales,Kaggle,5,0.8889,0.75
+TEACHER,LiveCareer,97,0.85,0.8182
+Testing,Kaggle,7,0.7273,0.8333

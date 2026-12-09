@@ -1,0 +1,59 @@
+{
+ "dataset": {
+  "records": 1432,
+  "fields": 33,
+  "unique_texts": 636,
+  "exact_duplicate_records": 796,
+  "duplicate_rate": 0.5559,
+  "largest_copy_count": 18,
+  "by_source": {
+   "Kaggle": {
+    "records": 888,
+    "unique": 153,
+    "fields": 23,
+    "duplicate_rate": 0.8277
+   },
+   "LiveCareer": {
+    "records": 544,
+    "unique": 483,
+    "fields": 10,
+    "duplicate_rate": 0.1121
+   }
+  },
+  "label_conflicts": 0
+ },
+ "reproduction": {
+  "test_docs": 287,
+  "train_accuracy": 0.9066,
+  "test_accuracy": 0.8502,
+  "weighted_f1": 0.8345,
+  "test_docs_with_copy_in_train": 187,
+  "leak_rate": 0.6516,
+  "accuracy_on_copied": 0.9947,
+  "accuracy_on_unseen": 0.58,
+  "unseen_docs": 100
+ },
+ "dedup_records": 625,
+ "dedup_fields": 30,
+ "best_p3_model": "Linear SVM",
+ "per_source_macro_f1": {
+  "Kaggle": {
+   "f1_best": 0.847,
+   "f1_original_knn": 0.7164
+  },
+  "LiveCareer": {
+   "f1_best": 0.7084,
+   "f1_original_knn": 0.5961
+  }
+ },
+ "top_confusions_best_model": {
+  "AUTOMOBILE -> ADVOCATE": 13,
+  "CONSULTANT -> ADVOCATE": 9,
+  "ADVOCATE -> TEACHER": 9,
+  "TEACHER -> ADVOCATE": 9,
+  "DIGITAL-MEDIA -> ADVOCATE": 6,
+  "CONSULTANT -> DIGITAL-MEDIA": 5,
+  "BUSINESS-DEVELOPMENT -> ADVOCATE": 3,
+  "AUTOMOBILE -> TEACHER": 3
+ }
+}

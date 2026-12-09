@@ -1,0 +1,11 @@
+fraction,n_train,model,accuracy
+0.2,100,k-NN (original),0.5488
+0.2,100,Linear SVM,0.576
+0.4,200,k-NN (original),0.5648
+0.4,200,Linear SVM,0.6592
+0.6,300,k-NN (original),0.6384
+0.6,300,Linear SVM,0.6976
+0.8,400,k-NN (original),0.656
+0.8,400,Linear SVM,0.7312
+1.0,500,k-NN (original),0.6784
+1.0,500,Linear SVM,0.7552

@@ -1,0 +1,16 @@
+model,protocol,accuracy,macro_f1,acc_copied,acc_unseen,accuracy_sd,macro_f1_sd
+"k-NN (original, k=5, Euclidean)",P1 original split,0.8502,0.8462,0.9947,0.58,,
+"k-NN (original, k=5, Euclidean)",P2 train-only vectoriser,0.8467,0.8449,,,,
+"k-NN (original, k=5, Euclidean)",P3 de-duplicated 5-fold CV,0.6784,0.6625,,,0.0333,0.0844
+"k-NN (cosine, tuned k)",P1 original split,0.8502,0.8478,1.0,0.57,,
+"k-NN (cosine, tuned k)",P2 train-only vectoriser,0.8502,0.8475,,,,
+"k-NN (cosine, tuned k)",P3 de-duplicated 5-fold CV,0.6928,0.6666,,,0.044,0.0849
+Multinomial naive Bayes,P1 original split,0.8571,0.8784,1.0,0.59,,
+Multinomial naive Bayes,P2 train-only vectoriser,0.8606,0.8795,,,,
+Multinomial naive Bayes,P3 de-duplicated 5-fold CV,0.6624,0.5789,,,0.0356,0.0792
+Logistic regression,P1 original split,0.892,0.9118,1.0,0.69,,
+Logistic regression,P2 train-only vectoriser,0.892,0.911,,,,
+Logistic regression,P3 de-duplicated 5-fold CV,0.7424,0.7273,,,0.0406,0.0785
+Linear SVM,P1 original split,0.892,0.9056,1.0,0.69,,
+Linear SVM,P2 train-only vectoriser,0.899,0.9091,,,,
+Linear SVM,P3 de-duplicated 5-fold CV,0.7696,0.7827,,,0.025,0.021

@@ -1,0 +1,88 @@
+{
+ "x1_summary": {
+  "Linear SVM": {
+   "leak_rate": {
+    "mean": 0.6617,
+    "std": 0.0329,
+    "min": 0.6098,
+    "max": 0.7317
+   },
+   "accuracy": {
+    "mean": 0.9096,
+    "std": 0.017,
+    "min": 0.8676,
+    "max": 0.9373
+   },
+   "acc_copied": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc_unseen": {
+    "mean": 0.7335,
+    "std": 0.0362,
+    "min": 0.6607,
+    "max": 0.8058
+   }
+  },
+  "k-NN (original)": {
+   "leak_rate": {
+    "mean": 0.6617,
+    "std": 0.0329,
+    "min": 0.6098,
+    "max": 0.7317
+   },
+   "accuracy": {
+    "mean": 0.8674,
+    "std": 0.0182,
+    "min": 0.8258,
+    "max": 0.8955
+   },
+   "acc_copied": {
+    "mean": 0.9866,
+    "std": 0.0114,
+    "min": 0.9653,
+    "max": 1.0
+   },
+   "acc_unseen": {
+    "mean": 0.6356,
+    "std": 0.0465,
+    "min": 0.566,
+    "max": 0.7449
+   }
+  }
+ },
+ "x2_kaggle_only": {
+  "records": 888,
+  "unique": 153,
+  "fields": 23,
+  "split_accuracy": 0.949438202247191,
+  "test_docs": 178,
+  "leak_rate": 0.9775280898876404,
+  "acc_copied": 0.9597701149425287,
+  "acc_unseen": 0.5,
+  "unseen_docs": 4,
+  "dedup_records": 153,
+  "dedup_fields": 23,
+  "dedup_cv3_accuracy": 0.8169934640522877,
+  "dedup_cv3_sd": 0.009243225897863333
+ },
+ "x4_stats": {
+  "bootstrap_macro_f1": {
+   "Linear SVM": {
+    "macro_f1": 0.7703927707162402,
+    "ci_low": 0.71023123822585,
+    "ci_high": 0.8066285062187544
+   },
+   "k-NN (original)": {
+    "macro_f1": 0.680326734602183,
+    "ci_low": 0.617593462737485,
+    "ci_high": 0.7180109559059268
+   }
+  },
+  "svm_correct_knn_wrong": 70,
+  "svm_wrong_knn_correct": 22,
+  "mcnemar_p": 5.348143171041871e-07
+ }
+}

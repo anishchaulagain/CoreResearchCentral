@@ -1,0 +1,58 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    name: Repository guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: No papers, data, weights, personal data or secrets
+        run: python tools/check_repo.py
+
+  lint:
+    name: Lint (syntax and undefined names)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install ruff
+      - run: ruff check .
+
+  numbers:
+    name: Recompute published numbers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: "*/requirements.txt"
+      - run: pip install numpy pandas scipy scikit-learn
+      - name: Run every project's results/check_numbers.py
+        run: |
+          set -e
+          for f in */results/check_numbers.py; do
+            [ "${f%%/*}" = "templates" ] && continue
+            echo "::group::$f"
+            (cd "$(dirname "$f")" && python check_numbers.py)
+            echo "::endgroup::"
+          done

@@ -1,0 +1,39 @@
+name: Reproduction problem
+description: A result, script or download does not reproduce as described
+labels: [reproduction]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      options:
+        - resume-duplicate-leakage
+        - resume-classifier-reevaluation
+        - heritage-image-colorization
+        - templates / repository
+    validations:
+      required: true
+  - type: input
+    id: script
+    attributes:
+      label: Script or experiment ID
+      placeholder: e.g. code/run_e19_repeated_cv.py (E19)
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. observed
+      description: The number or behaviour the README or paper describes, and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, `pip freeze` of the main packages, CPU/GPU or Kaggle.
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or traceback
+      description: Do not paste résumé text or other personal data.
+      render: text

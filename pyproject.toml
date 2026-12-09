@@ -1,0 +1,14 @@
+# Tool configuration only: the projects are folders of scripts, not an installable package.
+
+[tool.ruff]
+target-version = "py311"
+line-length = 150
+extend-exclude = ["*/paper/", "templates/"]
+# Defined at run time with exec(): the label maps come from run_full.py (shared by the revision scripts) and ResUNet
+# from v3_train.py, so every script uses exactly the code that produced the paper's numbers.
+builtins = ["KAGGLE_MAP", "LIVECAREER_MAP", "ResUNet"]
+
+[tool.ruff.lint]
+# Checks that catch broken code without restyling the published experiments:
+# syntax errors (E9), invalid comparisons (F63), misplaced statements (F7), undefined names (F82).
+select = ["E9", "F63", "F7", "F82"]

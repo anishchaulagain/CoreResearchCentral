@@ -1,0 +1,171 @@
+heritage: train 697 / val 77 / test 270 (test sites: ['Ashok_stupa_Chaitya', 'Bhagwati_Temple', 'Ganesh_Mandir_Patan', 'Hiranya_Varna_Mahavihar_Golden_Temple', 'Shiva_Panchayatan_Temple', 'Sujat_Prabha_Maha_Bihar'])
+landscape: train 5833 / val 300 / test 996 (excluded)
+cached land_train in 428s
+cached land_val in 21s
+cached her_train in 124s
+cached her_val in 11s
+[A1] epoch 1/15  l1 0.0812  val_l1 0.0650  30s
+[A1] epoch 2/15  l1 0.0671  val_l1 0.0643  30s
+[A1] epoch 3/15  l1 0.0645  val_l1 0.0641  30s
+[A1] epoch 4/15  l1 0.0635  val_l1 0.0619  31s
+[A1] epoch 5/15  l1 0.0618  val_l1 0.0623  32s
+[A1] epoch 6/15  l1 0.0607  val_l1 0.0616  32s
+[A1] epoch 7/15  l1 0.0597  val_l1 0.0606  32s
+[A1] epoch 8/15  l1 0.0585  val_l1 0.0607  32s
+[A1] epoch 9/15  l1 0.0575  val_l1 0.0605  32s
+[A1] epoch 10/15  l1 0.0565  val_l1 0.0606  32s
+[A1] epoch 11/15  l1 0.0558  val_l1 0.0600  32s
+[A1] epoch 12/15  l1 0.0545  val_l1 0.0597  32s
+[A1] epoch 13/15  l1 0.0538  val_l1 0.0615  32s
+[A1] epoch 14/15  l1 0.0527  val_l1 0.0597  32s
+[A1] epoch 15/15  l1 0.0519  val_l1 0.0602  32s
+PHASE A1 DONE
+[A2] epoch 1/15  d 0.6647  g_adv 0.8305  g_l1 0.0611  d_real 0.5268  d_fake 0.4534  val_l1 0.0649  62s
+[A2] epoch 2/15  d 0.6285  g_adv 0.9342  g_l1 0.0647  d_real 0.5552  d_fake 0.4174  val_l1 0.0751  62s
+[A2] epoch 3/15  d 0.6306  g_adv 0.9460  g_l1 0.0647  d_real 0.5543  d_fake 0.4154  val_l1 0.0685  62s
+[A2] epoch 4/15  d 0.6293  g_adv 0.9530  g_l1 0.0643  d_real 0.5551  d_fake 0.4116  val_l1 0.0791  62s
+[A2] epoch 5/15  d 0.6306  g_adv 0.9457  g_l1 0.0643  d_real 0.5566  d_fake 0.4124  val_l1 0.0758  62s
+[A2] epoch 6/15  d 0.6439  g_adv 0.9107  g_l1 0.0632  d_real 0.5435  d_fake 0.4228  val_l1 0.0721  62s
+[A2] epoch 7/15  d 0.6447  g_adv 0.9100  g_l1 0.0622  d_real 0.5445  d_fake 0.4221  val_l1 0.0710  62s
+heritage: train 697 / val 77 / test 270 (test sites: ['Ashok_stupa_Chaitya', 'Bhagwati_Temple', 'Ganesh_Mandir_Patan', 'Hiranya_Varna_Mahavihar_Golden_Temple', 'Shiva_Panchayatan_Temple', 'Sujat_Prabha_Maha_Bihar'])
+landscape: train 5833 / val 300 / test 996 (excluded)
+RESUMING phase A2 epoch 7
+[A2] epoch 8/75  d 0.6462  g_adv 0.8931  g_l1 0.0604  d_real 0.5433  d_fake 0.4272  val_l1 0.0706  63s
+[A2] epoch 9/75  d 0.6445  g_adv 0.8960  g_l1 0.0600  d_real 0.5464  d_fake 0.4266  val_l1 0.0681  62s
+[A2] epoch 10/75  d 0.6421  g_adv 0.8898  g_l1 0.0581  d_real 0.5438  d_fake 0.4276  val_l1 0.0671  62s
+[A2] epoch 11/75  d 0.6536  g_adv 0.8824  g_l1 0.0576  d_real 0.5391  d_fake 0.4304  val_l1 0.0709  62s
+[A2] epoch 12/75  d 0.6519  g_adv 0.8728  g_l1 0.0571  d_real 0.5378  d_fake 0.4339  val_l1 0.0710  62s
+[A2] epoch 13/75  d 0.6466  g_adv 0.8777  g_l1 0.0558  d_real 0.5422  d_fake 0.4308  val_l1 0.0725  62s
+[A2] epoch 14/75  d 0.6544  g_adv 0.8571  g_l1 0.0553  d_real 0.5357  d_fake 0.4382  val_l1 0.0676  62s
+[A2] epoch 15/75  d 0.6533  g_adv 0.8668  g_l1 0.0545  d_real 0.5376  d_fake 0.4351  val_l1 0.0706  62s
+[A2] epoch 16/75  d 0.6510  g_adv 0.8672  g_l1 0.0540  d_real 0.5383  d_fake 0.4354  val_l1 0.0690  62s
+[A2] epoch 17/75  d 0.6521  g_adv 0.8784  g_l1 0.0529  d_real 0.5401  d_fake 0.4336  val_l1 0.0660  62s
+[A2] epoch 18/75  d 0.6525  g_adv 0.8589  g_l1 0.0525  d_real 0.5369  d_fake 0.4383  val_l1 0.0700  62s
+[A2] epoch 19/75  d 0.6500  g_adv 0.8667  g_l1 0.0513  d_real 0.5391  d_fake 0.4368  val_l1 0.0659  63s
+[A2] epoch 20/75  d 0.6516  g_adv 0.8692  g_l1 0.0510  d_real 0.5381  d_fake 0.4351  val_l1 0.0688  63s
+[A2] epoch 21/75  d 0.6532  g_adv 0.8722  g_l1 0.0506  d_real 0.5379  d_fake 0.4345  val_l1 0.0693  62s
+[A2] epoch 22/75  d 0.6556  g_adv 0.8539  g_l1 0.0501  d_real 0.5344  d_fake 0.4402  val_l1 0.0678  63s
+[A2] epoch 23/75  d 0.6543  g_adv 0.8676  g_l1 0.0497  d_real 0.5368  d_fake 0.4366  val_l1 0.0670  63s
+[A2] epoch 24/75  d 0.6499  g_adv 0.8659  g_l1 0.0489  d_real 0.5391  d_fake 0.4368  val_l1 0.0718  62s
+[A2] epoch 25/75  d 0.6554  g_adv 0.8647  g_l1 0.0487  d_real 0.5383  d_fake 0.4378  val_l1 0.0670  62s
+[A2] epoch 26/75  d 0.6499  g_adv 0.8677  g_l1 0.0483  d_real 0.5401  d_fake 0.4348  val_l1 0.0658  63s
+[A2] epoch 27/75  d 0.6523  g_adv 0.8687  g_l1 0.0473  d_real 0.5390  d_fake 0.4363  val_l1 0.0680  62s
+[A2] epoch 28/75  d 0.6514  g_adv 0.8573  g_l1 0.0477  d_real 0.5368  d_fake 0.4389  val_l1 0.0685  62s
+[A2] epoch 29/75  d 0.6502  g_adv 0.8669  g_l1 0.0476  d_real 0.5393  d_fake 0.4354  val_l1 0.0683  63s
+[A2] epoch 30/75  d 0.6494  g_adv 0.8678  g_l1 0.0462  d_real 0.5400  d_fake 0.4368  val_l1 0.0665  62s
+[A2] epoch 31/75  d 0.6521  g_adv 0.8636  g_l1 0.0454  d_real 0.5393  d_fake 0.4376  val_l1 0.0656  63s
+[A2] epoch 32/75  d 0.6497  g_adv 0.8660  g_l1 0.0454  d_real 0.5389  d_fake 0.4356  val_l1 0.0669  62s
+[A2] epoch 33/75  d 0.6549  g_adv 0.8670  g_l1 0.0451  d_real 0.5378  d_fake 0.4364  val_l1 0.0677  62s
+[A2] epoch 34/75  d 0.6497  g_adv 0.8609  g_l1 0.0448  d_real 0.5382  d_fake 0.4377  val_l1 0.0694  63s
+[A2] epoch 35/75  d 0.6550  g_adv 0.8709  g_l1 0.0451  d_real 0.5381  d_fake 0.4358  val_l1 0.0684  63s
+[A2] epoch 36/75  d 0.6507  g_adv 0.8614  g_l1 0.0440  d_real 0.5391  d_fake 0.4388  val_l1 0.0685  63s
+[A2] epoch 37/75  d 0.6520  g_adv 0.8688  g_l1 0.0435  d_real 0.5383  d_fake 0.4365  val_l1 0.0647  62s
+[A2] epoch 38/75  d 0.6508  g_adv 0.8657  g_l1 0.0436  d_real 0.5380  d_fake 0.4382  val_l1 0.0663  62s
+[A2] epoch 39/75  d 0.6523  g_adv 0.8674  g_l1 0.0429  d_real 0.5383  d_fake 0.4362  val_l1 0.0682  63s
+[A2] epoch 40/75  d 0.6518  g_adv 0.8652  g_l1 0.0427  d_real 0.5375  d_fake 0.4372  val_l1 0.0672  62s
+[A2] epoch 41/75  d 0.6488  g_adv 0.8693  g_l1 0.0426  d_real 0.5391  d_fake 0.4357  val_l1 0.0680  63s
+[A2] epoch 42/75  d 0.6555  g_adv 0.8704  g_l1 0.0418  d_real 0.5372  d_fake 0.4372  val_l1 0.0645  63s
+[A2] epoch 43/75  d 0.6505  g_adv 0.8611  g_l1 0.0424  d_real 0.5381  d_fake 0.4381  val_l1 0.0662  63s
+[A2] epoch 44/75  d 0.6534  g_adv 0.8688  g_l1 0.0416  d_real 0.5372  d_fake 0.4362  val_l1 0.0659  63s
+[A2] epoch 45/75  d 0.6485  g_adv 0.8669  g_l1 0.0414  d_real 0.5386  d_fake 0.4356  val_l1 0.0657  63s
+[A2] epoch 46/75  d 0.6553  g_adv 0.8703  g_l1 0.0412  d_real 0.5387  d_fake 0.4364  val_l1 0.0660  63s
+[A2] epoch 47/75  d 0.6567  g_adv 0.8945  g_l1 0.0477  d_real 0.5394  d_fake 0.4286  val_l1 0.0693  63s
+[A2] epoch 48/75  d 0.6462  g_adv 0.8729  g_l1 0.0443  d_real 0.5412  d_fake 0.4336  val_l1 0.0675  62s
+[A2] epoch 49/75  d 0.6496  g_adv 0.8684  g_l1 0.0418  d_real 0.5402  d_fake 0.4354  val_l1 0.0653  62s
+[A2] epoch 50/75  d 0.6509  g_adv 0.8721  g_l1 0.0408  d_real 0.5401  d_fake 0.4355  val_l1 0.0649  63s
+[A2] epoch 51/75  d 0.6493  g_adv 0.8665  g_l1 0.0402  d_real 0.5388  d_fake 0.4363  val_l1 0.0673  63s
+[A2] epoch 52/75  d 0.6512  g_adv 0.8629  g_l1 0.0396  d_real 0.5378  d_fake 0.4387  val_l1 0.0648  63s
+[A2] epoch 53/75  d 0.6541  g_adv 0.8714  g_l1 0.0397  d_real 0.5396  d_fake 0.4363  val_l1 0.0654  63s
+[A2] epoch 54/75  d 0.6511  g_adv 0.8651  g_l1 0.0392  d_real 0.5377  d_fake 0.4365  val_l1 0.0644  63s
+[A2] epoch 55/75  d 0.6561  g_adv 0.8648  g_l1 0.0390  d_real 0.5366  d_fake 0.4394  val_l1 0.0647  62s
+[A2] epoch 56/75  d 0.6502  g_adv 0.8666  g_l1 0.0388  d_real 0.5387  d_fake 0.4372  val_l1 0.0647  63s
+[A2] epoch 57/75  d 0.6548  g_adv 0.8658  g_l1 0.0392  d_real 0.5373  d_fake 0.4379  val_l1 0.0655  63s
+[A2] epoch 58/75  d 0.6526  g_adv 0.8644  g_l1 0.0386  d_real 0.5384  d_fake 0.4369  val_l1 0.0678  63s
+[A2] epoch 59/75  d 0.6543  g_adv 0.8596  g_l1 0.0389  d_real 0.5360  d_fake 0.4394  val_l1 0.0655  62s
+[A2] epoch 60/75  d 0.6542  g_adv 0.8635  g_l1 0.0381  d_real 0.5368  d_fake 0.4386  val_l1 0.0676  63s
+[A2] epoch 61/75  d 0.6535  g_adv 0.8631  g_l1 0.0376  d_real 0.5383  d_fake 0.4387  val_l1 0.0641  62s
+[A2] epoch 62/75  d 0.6555  g_adv 0.8581  g_l1 0.0377  d_real 0.5345  d_fake 0.4406  val_l1 0.0640  62s
+[A2] epoch 63/75  d 0.6533  g_adv 0.8641  g_l1 0.0378  d_real 0.5369  d_fake 0.4385  val_l1 0.0686  63s
+[A2] epoch 64/75  d 0.6588  g_adv 0.8586  g_l1 0.0377  d_real 0.5358  d_fake 0.4414  val_l1 0.0660  63s
+[A2] epoch 65/75  d 0.6529  g_adv 0.8631  g_l1 0.0376  d_real 0.5373  d_fake 0.4382  val_l1 0.0656  63s
+[A2] epoch 66/75  d 0.6560  g_adv 0.8600  g_l1 0.0376  d_real 0.5354  d_fake 0.4401  val_l1 0.0663  62s
+[A2] epoch 67/75  d 0.6516  g_adv 0.8566  g_l1 0.0374  d_real 0.5380  d_fake 0.4392  val_l1 0.0639  63s
+[A2] epoch 68/75  d 0.6554  g_adv 0.8633  g_l1 0.0370  d_real 0.5359  d_fake 0.4391  val_l1 0.0651  63s
+[A2] epoch 69/75  d 0.6533  g_adv 0.8628  g_l1 0.0373  d_real 0.5363  d_fake 0.4379  val_l1 0.0690  62s
+[A2] epoch 70/75  d 0.6579  g_adv 0.8604  g_l1 0.0372  d_real 0.5348  d_fake 0.4401  val_l1 0.0670  62s
+[A2] epoch 71/75  d 0.6567  g_adv 0.8597  g_l1 0.0369  d_real 0.5353  d_fake 0.4404  val_l1 0.0646  63s
+[A2] epoch 72/75  d 0.6585  g_adv 0.8629  g_l1 0.0365  d_real 0.5354  d_fake 0.4403  val_l1 0.0662  62s
+[A2] epoch 73/75  d 0.6531  g_adv 0.8569  g_l1 0.0364  d_real 0.5363  d_fake 0.4394  val_l1 0.0647  62s
+[A2] epoch 74/75  d 0.6534  g_adv 0.8586  g_l1 0.0365  d_real 0.5368  d_fake 0.4396  val_l1 0.0668  62s
+[A2] epoch 75/75  d 0.6549  g_adv 0.8651  g_l1 0.0365  d_real 0.5365  d_fake 0.4378  val_l1 0.0652  62s
+PHASE A2 DONE
+[B1] epoch 1/10  l1 0.0650  val_l1 0.0697  31s
+[B1] epoch 2/10  l1 0.0542  val_l1 0.0643  31s
+[B1] epoch 3/10  l1 0.0501  val_l1 0.0624  31s
+[B1] epoch 4/10  l1 0.0469  val_l1 0.0601  31s
+[B1] epoch 5/10  l1 0.0449  val_l1 0.0582  31s
+[B1] epoch 6/10  l1 0.0430  val_l1 0.0575  31s
+[B1] epoch 7/10  l1 0.0419  val_l1 0.0558  31s
+[B1] epoch 8/10  l1 0.0407  val_l1 0.0546  31s
+[B1] epoch 9/10  l1 0.0397  val_l1 0.0537  31s
+[B1] epoch 10/10  l1 0.0388  val_l1 0.0537  31s
+PHASE B1 DONE
+[B2] epoch 1/15  d 0.5647  g_adv 0.9706  g_l1 0.0453  d_real 0.5882  d_fake 0.3943  val_l1 0.0597  61s
+[B2] epoch 2/15  d 0.5884  g_adv 0.9231  g_l1 0.0446  d_real 0.5705  d_fake 0.4120  val_l1 0.0606  60s
+[B2] epoch 3/15  d 0.5894  g_adv 0.9297  g_l1 0.0435  d_real 0.5722  d_fake 0.4100  val_l1 0.0601  61s
+[B2] epoch 4/15  d 0.5870  g_adv 0.9412  g_l1 0.0426  d_real 0.5730  d_fake 0.4076  val_l1 0.0576  60s
+[B2] epoch 5/15  d 0.5887  g_adv 0.9500  g_l1 0.0416  d_real 0.5745  d_fake 0.4051  val_l1 0.0595  60s
+[B2] epoch 6/15  d 0.5883  g_adv 0.9578  g_l1 0.0411  d_real 0.5752  d_fake 0.4039  val_l1 0.0592  61s
+[B2] epoch 7/15  d 0.5910  g_adv 0.9475  g_l1 0.0404  d_real 0.5728  d_fake 0.4070  val_l1 0.0559  60s
+[B2] epoch 8/15  d 0.5930  g_adv 0.9554  g_l1 0.0399  d_real 0.5730  d_fake 0.4053  val_l1 0.0549  60s
+[B2] epoch 9/15  d 0.5974  g_adv 0.9582  g_l1 0.0392  d_real 0.5718  d_fake 0.4051  val_l1 0.0551  60s
+[B2] epoch 10/15  d 0.5927  g_adv 0.9538  g_l1 0.0387  d_real 0.5731  d_fake 0.4059  val_l1 0.0548  60s
+[B2] epoch 11/15  d 0.5946  g_adv 0.9623  g_l1 0.0384  d_real 0.5725  d_fake 0.4053  val_l1 0.0556  60s
+[B2] epoch 12/15  d 0.5949  g_adv 0.9622  g_l1 0.0380  d_real 0.5730  d_fake 0.4042  val_l1 0.0550  61s
+[B2] epoch 13/15  d 0.5926  g_adv 0.9613  g_l1 0.0377  d_real 0.5738  d_fake 0.4049  val_l1 0.0543  61s
+[B2] epoch 14/15  d 0.5946  g_adv 0.9597  g_l1 0.0375  d_real 0.5728  d_fake 0.4055  val_l1 0.0561  61s
+[B2] epoch 15/15  d 0.5978  g_adv 0.9663  g_l1 0.0370  d_real 0.5724  d_fake 0.4049  val_l1 0.0533  61s
+PHASE B2 DONE
+[C1] epoch 1/10  l1 0.0785  val_l1 0.0718  31s
+[C1] epoch 2/10  l1 0.0577  val_l1 0.0661  31s
+[C1] epoch 3/10  l1 0.0521  val_l1 0.0610  31s
+[C1] epoch 4/10  l1 0.0489  val_l1 0.0582  31s
+[C1] epoch 5/10  l1 0.0466  val_l1 0.0570  31s
+[C1] epoch 6/10  l1 0.0444  val_l1 0.0557  31s
+[C1] epoch 7/10  l1 0.0425  val_l1 0.0546  31s
+[C1] epoch 8/10  l1 0.0415  val_l1 0.0538  31s
+[C1] epoch 9/10  l1 0.0400  val_l1 0.0541  31s
+[C1] epoch 10/10  l1 0.0391  val_l1 0.0519  31s
+PHASE C1 DONE
+[C2] epoch 1/15  d 0.6697  g_adv 0.7658  g_l1 0.0401  d_real 0.5207  d_fake 0.4751  val_l1 0.0531  60s
+[C2] epoch 2/15  d 0.6401  g_adv 0.8290  g_l1 0.0419  d_real 0.5424  d_fake 0.4508  val_l1 0.0576  60s
+[C2] epoch 3/15  d 0.6473  g_adv 0.8211  g_l1 0.0416  d_real 0.5377  d_fake 0.4532  val_l1 0.0551  60s
+[C2] epoch 4/15  d 0.6537  g_adv 0.8173  g_l1 0.0409  d_real 0.5334  d_fake 0.4560  val_l1 0.0562  60s
+[C2] epoch 5/15  d 0.6555  g_adv 0.8084  g_l1 0.0403  d_real 0.5312  d_fake 0.4574  val_l1 0.0555  60s
+[C2] epoch 6/15  d 0.6514  g_adv 0.8150  g_l1 0.0395  d_real 0.5336  d_fake 0.4545  val_l1 0.0547  61s
+[C2] epoch 7/15  d 0.6570  g_adv 0.8243  g_l1 0.0391  d_real 0.5335  d_fake 0.4543  val_l1 0.0543  61s
+[C2] epoch 8/15  d 0.6511  g_adv 0.8174  g_l1 0.0380  d_real 0.5350  d_fake 0.4537  val_l1 0.0552  60s
+heritage: train 697 / val 77 / test 270 (test sites: ['Ashok_stupa_Chaitya', 'Bhagwati_Temple', 'Ganesh_Mandir_Patan', 'Hiranya_Varna_Mahavihar_Golden_Temple', 'Shiva_Panchayatan_Temple', 'Sujat_Prabha_Maha_Bihar'])
+landscape: train 5833 / val 300 / test 996 (excluded)
+cached land_train in 258s
+cached land_val in 12s
+cached her_train in 131s
+cached her_val in 11s
+RESUMING phase C2 epoch 0
+[C2] epoch 1/15  d 0.6787  g_adv 0.7439  g_l1 0.0399  d_real 0.5126  d_fake 0.4830  val_l1 0.0530  61s
+[C2] epoch 2/15  d 0.6449  g_adv 0.8248  g_l1 0.0415  d_real 0.5402  d_fake 0.4539  val_l1 0.0551  61s
+[C2] epoch 3/15  d 0.6493  g_adv 0.8101  g_l1 0.0411  d_real 0.5352  d_fake 0.4572  val_l1 0.0532  63s
+[C2] epoch 4/15  d 0.6550  g_adv 0.8142  g_l1 0.0406  d_real 0.5317  d_fake 0.4571  val_l1 0.0566  63s
+[C2] epoch 5/15  d 0.6542  g_adv 0.8106  g_l1 0.0399  d_real 0.5310  d_fake 0.4572  val_l1 0.0531  62s
+[C2] epoch 6/15  d 0.6534  g_adv 0.8181  g_l1 0.0390  d_real 0.5332  d_fake 0.4551  val_l1 0.0543  63s
+[C2] epoch 7/15  d 0.6618  g_adv 0.8138  g_l1 0.0387  d_real 0.5307  d_fake 0.4573  val_l1 0.0508  63s
+[C2] epoch 8/15  d 0.6520  g_adv 0.8009  g_l1 0.0378  d_real 0.5316  d_fake 0.4577  val_l1 0.0518  63s
+[C2] epoch 9/15  d 0.6537  g_adv 0.8178  g_l1 0.0370  d_real 0.5329  d_fake 0.4536  val_l1 0.0524  62s
+[C2] epoch 10/15  d 0.6501  g_adv 0.8183  g_l1 0.0372  d_real 0.5337  d_fake 0.4521  val_l1 0.0515  62s
+[C2] epoch 11/15  d 0.6519  g_adv 0.8123  g_l1 0.0367  d_real 0.5337  d_fake 0.4549  val_l1 0.0529  63s
+[C2] epoch 12/15  d 0.6555  g_adv 0.8185  g_l1 0.0363  d_real 0.5321  d_fake 0.4532  val_l1 0.0510  63s
+[C2] epoch 13/15  d 0.6529  g_adv 0.8245  g_l1 0.0356  d_real 0.5340  d_fake 0.4519  val_l1 0.0514  63s
+[C2] epoch 14/15  d 0.6673  g_adv 0.8355  g_l1 0.0349  d_real 0.5334  d_fake 0.4527  val_l1 0.0505  63s
+[C2] epoch 15/15  d 0.6464  g_adv 0.8110  g_l1 0.0349  d_real 0.5345  d_fake 0.4534  val_l1 0.0509  63s
+PHASE C2 DONE
+ALL DONE

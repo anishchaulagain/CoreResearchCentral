@@ -1,0 +1,69 @@
+
+===== heritage_test: n=270 =====
+Grayscale input                            PSNR 24.671±5.443  SSIM 0.935±0.061  LPIPS 0.205±0.096  DeltaE2000 9.495±4.564  Colorfulness 0.000±0.000
+Zhang et al. [ECCV16]                      PSNR 22.137±3.407  SSIM 0.916±0.053  LPIPS 0.173±0.077  DeltaE2000 11.574±3.781  Colorfulness 41.013±13.871
+Original model (RGB, MSE-dominated)        PSNR 23.679±4.226  SSIM 0.921±0.058  LPIPS 0.176±0.080  DeltaE2000 10.161±3.691  Colorfulness 19.119±7.620
+Landscape cGAN U-Net                       PSNR 23.110±3.746  SSIM 0.910±0.059  LPIPS 0.170±0.079  DeltaE2000 11.103±4.360  Colorfulness 29.656±12.751
+Heritage-only cGAN U-Net                   PSNR 23.964±4.608  SSIM 0.913±0.062  LPIPS 0.158±0.079  DeltaE2000 9.877±4.160  Colorfulness 29.716±10.944
+Ours: landscape→heritage, L1 stage only    PSNR 25.031±4.589  SSIM 0.938±0.054  LPIPS 0.143±0.077  DeltaE2000 8.986±3.694  Colorfulness 22.929±11.583
+Ours: landscape→heritage (full)            PSNR 24.074±4.194  SSIM 0.914±0.058  LPIPS 0.153±0.073  DeltaE2000 9.769±3.622  Colorfulness 31.062±11.070
+  Ours: landscape→heritage (fu vs Zhang et al. [ECCV16]: PSNR Δmed +1.256 p=6.1e-09 win%=60  SSIM Δmed -0.002 p=1.5e-01 win%=48  LPIPS Δmed -0.015 p=5.5e-04 win%=57  DeltaE2000 Δmed -1.291 p=9.3e-09 win%=62  Colorfulness Δmed -10.183 p=8.7e-19 win%=25
+  Ours: landscape→heritage (fu vs Original model (RGB, MSE-dominated: PSNR Δmed +0.189 p=1.1e-01 win%=53  SSIM Δmed -0.009 p=8.1e-07 win%=35  LPIPS Δmed -0.021 p=8.9e-08 win%=62  DeltaE2000 Δmed -0.059 p=1.4e-01 win%=52  Colorfulness Δmed +11.681 p=1.7e-29 win%=84
+  Ours: landscape→heritage (fu vs Landscape cGAN U-Net: PSNR Δmed +0.874 p=2.8e-07 win%=65  SSIM Δmed +0.004 p=3.9e-03 win%=56  LPIPS Δmed -0.017 p=1.6e-06 win%=62  DeltaE2000 Δmed -1.422 p=2.6e-11 win%=67  Colorfulness Δmed +1.705 p=1.3e-01 win%=54
+  Ours: landscape→heritage (fu vs Heritage-only cGAN U-Net: PSNR Δmed +0.101 p=2.7e-01 win%=52  SSIM Δmed -0.002 p=8.1e-01 win%=47  LPIPS Δmed -0.007 p=5.8e-03 win%=59  DeltaE2000 Δmed +0.000 p=6.2e-01 win%=50  Colorfulness Δmed +1.515 p=1.1e-02 win%=57
+  Ours: landscape→heritage (fu vs Ours: landscape→heritage, L1 stage: PSNR Δmed -0.838 p=4.8e-16 win%=29  SSIM Δmed -0.021 p=5.4e-44 win%=4  LPIPS Δmed +0.006 p=3.3e-04 win%=42  DeltaE2000 Δmed +0.840 p=1.8e-14 win%=25  Colorfulness Δmed +8.253 p=5.7e-33 win%=85
+  Ours: landscape→heritage (fu vs Grayscale input: PSNR Δmed +0.423 p=3.2e-01 win%=56  SSIM Δmed -0.017 p=1.3e-28 win%=19  LPIPS Δmed -0.053 p=1.7e-21 win%=74  DeltaE2000 Δmed -0.003 p=7.1e-01 win%=50  Colorfulness Δmed +28.646 p=4.9e-46 win%=100
+
+===== heritage_test: n=270 =====
+Grayscale input                            PSNR 24.671±5.443  SSIM 0.935±0.061  LPIPS 0.205±0.096  DeltaE2000 9.495±4.564  Colorfulness 0.000±0.000
+Zhang et al. [ECCV16]                      PSNR 22.137±3.407  SSIM 0.916±0.053  LPIPS 0.173±0.077  DeltaE2000 11.574±3.781  Colorfulness 41.013±13.871
+Original model (RGB, MSE-dominated)        PSNR 23.679±4.226  SSIM 0.921±0.058  LPIPS 0.176±0.080  DeltaE2000 10.161±3.691  Colorfulness 19.119±7.620
+Landscape cGAN U-Net                       PSNR 23.110±3.746  SSIM 0.910±0.059  LPIPS 0.170±0.079  DeltaE2000 11.103±4.360  Colorfulness 29.656±12.751
+Heritage-only cGAN U-Net                   PSNR 23.964±4.608  SSIM 0.913±0.062  LPIPS 0.158±0.079  DeltaE2000 9.877±4.160  Colorfulness 29.716±10.944
+Ours: landscape→heritage, L1 stage only    PSNR 25.031±4.589  SSIM 0.938±0.054  LPIPS 0.143±0.077  DeltaE2000 8.986±3.694  Colorfulness 22.929±11.583
+Ours: landscape→heritage (full)            PSNR 24.074±4.194  SSIM 0.914±0.058  LPIPS 0.153±0.073  DeltaE2000 9.769±3.622  Colorfulness 31.062±11.070
+  Ours: landscape→heritage, L1 vs Zhang et al. [ECCV16]: PSNR Δmed +1.814 p=3.0e-17 win%=73  SSIM Δmed +0.018 p=3.1e-23 win%=78  LPIPS Δmed -0.020 p=1.8e-07 win%=64  DeltaE2000 Δmed -1.913 p=2.6e-15 win%=73  Colorfulness Δmed -16.751 p=1.2e-36 win%=14
+  Ours: landscape→heritage, L1 vs Landscape cGAN U-Net: PSNR Δmed +1.928 p=5.0e-19 win%=77  SSIM Δmed +0.025 p=2.2e-35 win%=87  LPIPS Δmed -0.025 p=5.9e-16 win%=72  DeltaE2000 Δmed -2.418 p=2.0e-20 win%=80  Colorfulness Δmed -6.500 p=1.2e-18 win%=22
+
+===== landscape_test: n=996 =====
+Grayscale input                            PSNR 23.403±4.629  SSIM 0.940±0.057  LPIPS 0.213±0.094  DeltaE2000 10.520±4.203  Colorfulness 0.000±0.000
+Zhang et al. [ECCV16]                      PSNR 23.239±3.769  SSIM 0.933±0.052  LPIPS 0.155±0.081  DeltaE2000 11.086±4.641  Colorfulness 39.870±14.840
+Original model (RGB, MSE-dominated)        PSNR 21.981±3.984  SSIM 0.920±0.058  LPIPS 0.216±0.095  DeltaE2000 13.503±5.046  Colorfulness 18.122±7.075
+Landscape cGAN U-Net                       PSNR 25.168±3.789  SSIM 0.935±0.050  LPIPS 0.118±0.063  DeltaE2000 8.765±3.533  Colorfulness 33.390±14.063
+Heritage-only cGAN U-Net                   PSNR 22.353±3.648  SSIM 0.910±0.053  LPIPS 0.184±0.077  DeltaE2000 11.623±4.111  Colorfulness 31.880±13.298
+Ours: landscape→heritage, L1 stage only    PSNR 23.764±4.094  SSIM 0.938±0.050  LPIPS 0.152±0.074  DeltaE2000 10.605±4.129  Colorfulness 29.374±16.520
+Ours: landscape→heritage (full)            PSNR 22.293±3.591  SSIM 0.904±0.052  LPIPS 0.188±0.077  DeltaE2000 12.247±4.151  Colorfulness 34.013±13.180
+  Landscape cGAN U-Net vs Zhang et al. [ECCV16]: PSNR Δmed +1.508 p=1.1e-44 win%=68  SSIM Δmed +0.001 p=7.6e-02 win%=51  LPIPS Δmed -0.025 p=1.3e-49 win%=71  DeltaE2000 Δmed -1.649 p=1.0e-57 win%=72  Colorfulness Δmed -6.112 p=1.4e-42 win%=31
+  Landscape cGAN U-Net vs Original model (RGB, MSE-dominated: PSNR Δmed +2.643 p=2.6e-86 win%=77  SSIM Δmed +0.011 p=3.8e-38 win%=67  LPIPS Δmed -0.086 p=4.5e-129 win%=88  DeltaE2000 Δmed -3.976 p=3.2e-107 win%=81  Colorfulness Δmed +13.205 p=3.6e-125 win%=86
+  Landscape cGAN U-Net vs Grayscale input: PSNR Δmed +1.675 p=2.2e-39 win%=69  SSIM Δmed -0.006 p=1.6e-12 win%=39  LPIPS Δmed -0.087 p=4.2e-134 win%=89  DeltaE2000 Δmed -1.345 p=2.5e-31 win%=63  Colorfulness Δmed +30.270 p=1.5e-164 win%=100
+heritage_test GT colorfulness 38.34 removed gray GT 0 timing {'zhang_ms_cpu': 399.27, 'Landscape cGAN U-Net ms_gpu': 2.87, 'Heritage-only cGAN U-Net ms_gpu': 2.46, 'Ours: landscape→heritage, L1 stage only ms_gpu': 2.52, 'Ours: landscape→heritage (full) ms_gpu': 2.46}
+landscape_test GT colorfulness 37.73 removed gray GT 0 timing {'zhang_ms_cpu': 390.37, 'Landscape cGAN U-Net ms_gpu': 2.85, 'Heritage-only cGAN U-Net ms_gpu': 2.63, 'Ours: landscape→heritage, L1 stage only ms_gpu': 2.65, 'Ours: landscape→heritage (full) ms_gpu': 2.71}
+
+per-site (LPIPS / DeltaE):
+method                                 Grayscale input  Heritage-only cGAN U-Net  Landscape cGAN U-Net  Original model (RGB, MSE-dominated)  Ours: landscape→heritage (full)  Ours: landscape→heritage, L1 stage only  Zhang et al. [ECCV16]
+site                                                                                                                                                                                                                                        
+Ashok_stupa_Chaitya                              0.124                     0.161                 0.130                                0.152                            0.142                                    0.130                  0.140
+Bhagwati_Temple                                  0.222                     0.120                 0.151                                0.179                            0.110                                    0.133                  0.134
+Ganesh_Mandir_Patan                              0.127                     0.114                 0.125                                0.098                            0.122                                    0.082                  0.129
+Hiranya_Varna_Mahavihar_Golden_Temple            0.190                     0.162                 0.169                                0.151                            0.157                                    0.126                  0.184
+Shiva_Panchayatan_Temple                         0.335                     0.238                 0.248                                0.282                            0.231                                    0.239                  0.202
+Sujat_Prabha_Maha_Bihar                          0.177                     0.094                 0.152                                0.146                            0.098                                    0.096                  0.221
+site
+Ashok_stupa_Chaitya                      47
+Bhagwati_Temple                          30
+Ganesh_Mandir_Patan                      33
+Hiranya_Varna_Mahavihar_Golden_Temple    62
+Shiva_Panchayatan_Temple                 60
+Sujat_Prabha_Maha_Bihar                  38
+
+training history:
+A1: epochs 15  mean 31.4s/epoch  total 7.9 min  first {'epoch': 1, 'l1': 0.0812, 'val_l1': 0.065}  last {'epoch': 15, 'l1': 0.0519, 'val_l1': 0.0602}
+A2: epochs 75  mean 62.5s/epoch  total 78.2 min  first {'epoch': 1, 'd': 0.6647, 'g_adv': 0.8305, 'g_l1': 0.0611, 'd_real': 0.5268, 'd_fake': 0.4534, 'val_l1': 0.0649}  last {'epoch': 75, 'd': 0.6549, 'g_adv': 0.8651, 'g_l1': 0.0365, 'd_real': 0.5365, 'd_fake': 0.4378, 'val_l1': 0.0652}
+   best val_l1 0.0639 at epoch 67
+B1: epochs 10  mean 31.4s/epoch  total 5.2 min  first {'epoch': 1, 'l1': 0.065, 'val_l1': 0.0697}  last {'epoch': 10, 'l1': 0.0388, 'val_l1': 0.0537}
+B2: epochs 15  mean 60.5s/epoch  total 15.1 min  first {'epoch': 1, 'd': 0.5647, 'g_adv': 0.9706, 'g_l1': 0.0453, 'd_real': 0.5882, 'd_fake': 0.3943, 'val_l1': 0.0597}  last {'epoch': 15, 'd': 0.5978, 'g_adv': 0.9663, 'g_l1': 0.037, 'd_real': 0.5724, 'd_fake': 0.4049, 'val_l1': 0.0533}
+   best val_l1 0.0533 at epoch 15
+C1: epochs 10  mean 31.4s/epoch  total 5.2 min  first {'epoch': 1, 'l1': 0.0785, 'val_l1': 0.0718}  last {'epoch': 10, 'l1': 0.0391, 'val_l1': 0.0519}
+C2: epochs 15  mean 62.4s/epoch  total 15.6 min  first {'epoch': 1, 'd': 0.6787, 'g_adv': 0.7439, 'g_l1': 0.0399, 'd_real': 0.5126, 'd_fake': 0.483, 'val_l1': 0.053}  last {'epoch': 15, 'd': 0.6464, 'g_adv': 0.811, 'g_l1': 0.0349, 'd_real': 0.5345, 'd_fake': 0.4534, 'val_l1': 0.0509}
+   best val_l1 0.0505 at epoch 14
+total training minutes: 127.2

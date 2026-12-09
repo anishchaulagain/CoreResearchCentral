@@ -1,0 +1,258 @@
+{
+  "n_images": 996,
+  "n_removed_grayscale_gt": 0,
+  "gt_colorfulness": 37.73273468017578,
+  "timing": {
+    "zhang_ms_cpu": 390.3744263821338,
+    "Landscape cGAN U-Net ms_gpu": 2.8517045170427804,
+    "Heritage-only cGAN U-Net ms_gpu": 2.6260111705366387,
+    "Ours: landscape\u2192heritage, L1 stage only ms_gpu": 2.6526568405120727,
+    "Ours: landscape\u2192heritage (full) ms_gpu": 2.714474517178823
+  },
+  "wilcoxon": {
+    "Grayscale input | PSNR": {
+      "median_diff_main_minus_ref": -0.747728624497805,
+      "p": 1.542039015147267e-14
+    },
+    "Grayscale input | SSIM": {
+      "median_diff_main_minus_ref": -0.03421136190572227,
+      "p": 4.111088502884407e-131
+    },
+    "Grayscale input | LPIPS": {
+      "median_diff_main_minus_ref": -0.023293040692806244,
+      "p": 1.2678859621135111e-17
+    },
+    "Grayscale input | DeltaE2000": {
+      "median_diff_main_minus_ref": 1.7363800317404157,
+      "p": 1.0162676452488696e-31
+    },
+    "Grayscale input | MAE": {
+      "median_diff_main_minus_ref": 0.005155074627152477,
+      "p": 9.716732342579927e-15
+    },
+    "Grayscale input | Colorfulness": {
+      "median_diff_main_minus_ref": 32.37351827910354,
+      "p": 1.4935278405800435e-164
+    },
+    "Zhang et al. [ECCV16] | PSNR": {
+      "median_diff_main_minus_ref": -1.015362691924837,
+      "p": 2.7393883644647126e-16
+    },
+    "Zhang et al. [ECCV16] | SSIM": {
+      "median_diff_main_minus_ref": -0.02966479898404656,
+      "p": 2.692201542197514e-99
+    },
+    "Zhang et al. [ECCV16] | LPIPS": {
+      "median_diff_main_minus_ref": 0.03202570974826813,
+      "p": 1.051718951930211e-36
+    },
+    "Zhang et al. [ECCV16] | DeltaE2000": {
+      "median_diff_main_minus_ref": 1.1113221115100904,
+      "p": 2.1827985147023367e-16
+    },
+    "Zhang et al. [ECCV16] | MAE": {
+      "median_diff_main_minus_ref": 0.004630419212005826,
+      "p": 2.0063736100331917e-11
+    },
+    "Zhang et al. [ECCV16] | Colorfulness": {
+      "median_diff_main_minus_ref": -4.431330223987471,
+      "p": 1.2742918598250666e-27
+    },
+    "Original model (RGB, MSE-dominated) | PSNR": {
+      "median_diff_main_minus_ref": 0.2907320101557147,
+      "p": 0.004046437373885101
+    },
+    "Original model (RGB, MSE-dominated) | SSIM": {
+      "median_diff_main_minus_ref": -0.01610680990565133,
+      "p": 2.5245403416618094e-48
+    },
+    "Original model (RGB, MSE-dominated) | LPIPS": {
+      "median_diff_main_minus_ref": -0.022517498582601547,
+      "p": 3.0674878888266306e-22
+    },
+    "Original model (RGB, MSE-dominated) | DeltaE2000": {
+      "median_diff_main_minus_ref": -0.8032535906734601,
+      "p": 1.2904551541105817e-13
+    },
+    "Original model (RGB, MSE-dominated) | MAE": {
+      "median_diff_main_minus_ref": -0.005145975635019357,
+      "p": 1.2076731842589722e-17
+    },
+    "Original model (RGB, MSE-dominated) | Colorfulness": {
+      "median_diff_main_minus_ref": 14.756376019879305,
+      "p": 6.331618007622555e-128
+    },
+    "Landscape cGAN U-Net | PSNR": {
+      "median_diff_main_minus_ref": -2.663981458345111,
+      "p": 2.0745822372757115e-94
+    },
+    "Landscape cGAN U-Net | SSIM": {
+      "median_diff_main_minus_ref": -0.03003584895792394,
+      "p": 5.428364590408742e-110
+    },
+    "Landscape cGAN U-Net | LPIPS": {
+      "median_diff_main_minus_ref": 0.057518504559993744,
+      "p": 9.723821471596373e-117
+    },
+    "Landscape cGAN U-Net | DeltaE2000": {
+      "median_diff_main_minus_ref": 2.947540290904289,
+      "p": 5.400047403316045e-107
+    },
+    "Landscape cGAN U-Net | MAE": {
+      "median_diff_main_minus_ref": 0.013512841930581962,
+      "p": 2.7537266093153153e-96
+    },
+    "Landscape cGAN U-Net | Colorfulness": {
+      "median_diff_main_minus_ref": 0.5447576925061401,
+      "p": 0.06104381619519735
+    },
+    "Heritage-only cGAN U-Net | PSNR": {
+      "median_diff_main_minus_ref": -0.026877012913256948,
+      "p": 0.7461203840028977
+    },
+    "Heritage-only cGAN U-Net | SSIM": {
+      "median_diff_main_minus_ref": -0.004706597793875444,
+      "p": 8.884909444414673e-12
+    },
+    "Heritage-only cGAN U-Net | LPIPS": {
+      "median_diff_main_minus_ref": 0.0017973370850086212,
+      "p": 0.05890182297606494
+    },
+    "Heritage-only cGAN U-Net | DeltaE2000": {
+      "median_diff_main_minus_ref": 0.5144062625292047,
+      "p": 1.2160105855709376e-12
+    },
+    "Heritage-only cGAN U-Net | MAE": {
+      "median_diff_main_minus_ref": 0.0014318531749973155,
+      "p": 6.611899686297492e-05
+    },
+    "Heritage-only cGAN U-Net | Colorfulness": {
+      "median_diff_main_minus_ref": 1.8725027874973428,
+      "p": 1.7447300028627364e-11
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | PSNR": {
+      "median_diff_main_minus_ref": -1.3131733152771652,
+      "p": 1.7904832610126656e-106
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | SSIM": {
+      "median_diff_main_minus_ref": -0.03130818581145922,
+      "p": 6.878439569548106e-161
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | LPIPS": {
+      "median_diff_main_minus_ref": 0.030371159315109253,
+      "p": 1.3223930028407648e-92
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | DeltaE2000": {
+      "median_diff_main_minus_ref": 1.5189226037938024,
+      "p": 1.2267215807190607e-110
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | MAE": {
+      "median_diff_main_minus_ref": 0.006850901906031572,
+      "p": 2.76189829194229e-97
+    },
+    "Ours: landscape\u2192heritage, L1 stage only | Colorfulness": {
+      "median_diff_main_minus_ref": 5.598865136477211,
+      "p": 2.9062925416671296e-58
+    }
+  },
+  "summary": {
+    "Grayscale input": {
+      "PSNR_mean": 23.4028995762,
+      "PSNR_std": 4.6292809818,
+      "SSIM_mean": 0.9402942515,
+      "SSIM_std": 0.0570326262,
+      "LPIPS_mean": 0.2131924532,
+      "LPIPS_std": 0.0936282127,
+      "DeltaE2000_mean": 10.5198106982,
+      "DeltaE2000_std": 4.2031313491,
+      "MAE_mean": 0.0539265945,
+      "MAE_std": 0.0321556012,
+      "Colorfulness_mean": 0.0,
+      "Colorfulness_std": 0.0
+    },
+    "Zhang et al. [ECCV16]": {
+      "PSNR_mean": 23.2388797887,
+      "PSNR_std": 3.7688797049,
+      "SSIM_mean": 0.9328703876,
+      "SSIM_std": 0.0520137488,
+      "LPIPS_mean": 0.1554940962,
+      "LPIPS_std": 0.0813790393,
+      "DeltaE2000_mean": 11.0861654282,
+      "DeltaE2000_std": 4.6414524648,
+      "MAE_mean": 0.0546372185,
+      "MAE_std": 0.0297387224,
+      "Colorfulness_mean": 39.8700441415,
+      "Colorfulness_std": 14.8401881961
+    },
+    "Original model (RGB, MSE-dominated)": {
+      "PSNR_mean": 21.9807747364,
+      "PSNR_std": 3.9838692299,
+      "SSIM_mean": 0.9201376408,
+      "SSIM_std": 0.0583709981,
+      "LPIPS_mean": 0.215690514,
+      "LPIPS_std": 0.0946894037,
+      "DeltaE2000_mean": 13.5030673328,
+      "DeltaE2000_std": 5.0461404391,
+      "MAE_mean": 0.0666072459,
+      "MAE_std": 0.034708663,
+      "Colorfulness_mean": 18.1215190385,
+      "Colorfulness_std": 7.0753289859
+    },
+    "Landscape cGAN U-Net": {
+      "PSNR_mean": 25.1679652805,
+      "PSNR_std": 3.7893826661,
+      "SSIM_mean": 0.9349249146,
+      "SSIM_std": 0.049518402,
+      "LPIPS_mean": 0.1184277219,
+      "LPIPS_std": 0.0633560741,
+      "DeltaE2000_mean": 8.7651247941,
+      "DeltaE2000_std": 3.5333810152,
+      "MAE_mean": 0.0424392501,
+      "MAE_std": 0.0231461846,
+      "Colorfulness_mean": 33.3899754045,
+      "Colorfulness_std": 14.063278918
+    },
+    "Heritage-only cGAN U-Net": {
+      "PSNR_mean": 22.3529328057,
+      "PSNR_std": 3.6483615664,
+      "SSIM_mean": 0.9097096466,
+      "SSIM_std": 0.0528745538,
+      "LPIPS_mean": 0.1837008915,
+      "LPIPS_std": 0.0772192498,
+      "DeltaE2000_mean": 11.6230977584,
+      "DeltaE2000_std": 4.1112670195,
+      "MAE_mean": 0.0578019503,
+      "MAE_std": 0.0301272052,
+      "Colorfulness_mean": 31.8798699586,
+      "Colorfulness_std": 13.298218464
+    },
+    "Ours: landscape\u2192heritage, L1 stage only": {
+      "PSNR_mean": 23.7636046444,
+      "PSNR_std": 4.0938962694,
+      "SSIM_mean": 0.9376256452,
+      "SSIM_std": 0.0501124798,
+      "LPIPS_mean": 0.1523468544,
+      "LPIPS_std": 0.0743897035,
+      "DeltaE2000_mean": 10.6049485223,
+      "DeltaE2000_std": 4.1289198532,
+      "MAE_mean": 0.0520062951,
+      "MAE_std": 0.0289415732,
+      "Colorfulness_mean": 29.3739888155,
+      "Colorfulness_std": 16.5204104699
+    },
+    "Ours: landscape\u2192heritage (full)": {
+      "PSNR_mean": 22.293149914,
+      "PSNR_std": 3.590623321,
+      "SSIM_mean": 0.9038845255,
+      "SSIM_std": 0.0524474632,
+      "LPIPS_mean": 0.1878689958,
+      "LPIPS_std": 0.0767309608,
+      "DeltaE2000_mean": 12.2469188218,
+      "DeltaE2000_std": 4.1513998128,
+      "MAE_mean": 0.0597978782,
+      "MAE_std": 0.0301769984,
+      "Colorfulness_mean": 34.0130540035,
+      "Colorfulness_std": 13.1800100389
+    }
+  }
+}

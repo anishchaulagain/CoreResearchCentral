@@ -1,0 +1,43 @@
+site,method,PSNR,SSIM,LPIPS,DeltaE2000,Colorfulness
+Ashok_stupa_Chaitya,Grayscale input,28.655,0.9692,0.1235,5.9609,0.0
+Bhagwati_Temple,Grayscale input,22.768,0.9088,0.2216,10.8793,0.0
+Ganesh_Mandir_Patan,Grayscale input,30.2512,0.9793,0.1268,5.3843,0.0
+Hiranya_Varna_Mahavihar_Golden_Temple,Grayscale input,25.2472,0.9585,0.1897,8.3572,0.0
+Shiva_Panchayatan_Temple,Grayscale input,17.3495,0.8545,0.3354,15.7678,0.0
+Sujat_Prabha_Maha_Bihar,Grayscale input,27.0207,0.9662,0.1771,8.2962,0.0
+Ashok_stupa_Chaitya,Zhang et al. [ECCV16],23.7555,0.9468,0.1396,9.8406,31.3538
+Bhagwati_Temple,Zhang et al. [ECCV16],24.0659,0.9081,0.1341,8.6711,34.4171
+Ganesh_Mandir_Patan,Zhang et al. [ECCV16],24.8011,0.9619,0.1294,10.1281,29.1784
+Hiranya_Varna_Mahavihar_Golden_Temple,Zhang et al. [ECCV16],21.4129,0.9228,0.1844,12.8856,44.5913
+Shiva_Panchayatan_Temple,Zhang et al. [ECCV16],19.8483,0.8616,0.2018,12.6197,49.8933
+Sujat_Prabha_Maha_Bihar,Zhang et al. [ECCV16],21.0973,0.9177,0.2213,13.4723,48.5863
+Ashok_stupa_Chaitya,"Original model (RGB, MSE-dominated)",23.7585,0.9494,0.1525,10.9465,22.4582
+Bhagwati_Temple,"Original model (RGB, MSE-dominated)",22.966,0.869,0.1791,9.7949,16.5804
+Ganesh_Mandir_Patan,"Original model (RGB, MSE-dominated)",28.5861,0.9599,0.0985,6.4306,13.8802
+Hiranya_Varna_Mahavihar_Golden_Temple,"Original model (RGB, MSE-dominated)",25.174,0.9436,0.1508,8.9104,17.5571
+Shiva_Panchayatan_Temple,"Original model (RGB, MSE-dominated)",18.0821,0.8569,0.2817,14.1978,22.1943
+Sujat_Prabha_Maha_Bihar,"Original model (RGB, MSE-dominated)",26.2798,0.9567,0.146,8.3868,19.2343
+Ashok_stupa_Chaitya,Landscape cGAN U-Net,25.4001,0.9348,0.1297,8.2099,25.49
+Bhagwati_Temple,Landscape cGAN U-Net,23.9127,0.8968,0.1508,10.6547,25.4166
+Ganesh_Mandir_Patan,Landscape cGAN U-Net,25.5777,0.9477,0.1246,8.6275,25.4398
+Hiranya_Varna_Mahavihar_Golden_Temple,Landscape cGAN U-Net,23.3754,0.929,0.1686,10.8078,26.7821
+Shiva_Panchayatan_Temple,Landscape cGAN U-Net,18.7214,0.8425,0.2483,15.3716,41.5967
+Sujat_Prabha_Maha_Bihar,Landscape cGAN U-Net,23.994,0.9358,0.1518,10.9261,27.649
+Ashok_stupa_Chaitya,Heritage-only cGAN U-Net,23.5924,0.9152,0.1606,10.2864,32.3209
+Bhagwati_Temple,Heritage-only cGAN U-Net,25.0894,0.9102,0.1196,8.5215,27.6118
+Ganesh_Mandir_Patan,Heritage-only cGAN U-Net,27.1447,0.9571,0.1138,7.1105,26.5792
+Hiranya_Varna_Mahavihar_Golden_Temple,Heritage-only cGAN U-Net,24.653,0.9378,0.1622,8.7169,29.5581
+Shiva_Panchayatan_Temple,Heritage-only cGAN U-Net,18.4265,0.8303,0.2379,14.5317,35.9811
+Sujat_Prabha_Maha_Bihar,Heritage-only cGAN U-Net,28.3931,0.9652,0.0937,7.3899,21.2426
+Ashok_stupa_Chaitya,"Ours: landscape→heritage, L1 stage only",24.6586,0.9481,0.1296,9.3626,25.7312
+Bhagwati_Temple,"Ours: landscape→heritage, L1 stage only",25.9341,0.9296,0.1328,8.056,22.6468
+Ganesh_Mandir_Patan,"Ours: landscape→heritage, L1 stage only",29.4444,0.9776,0.0819,6.1503,17.8916
+Hiranya_Varna_Mahavihar_Golden_Temple,"Ours: landscape→heritage, L1 stage only",26.0644,0.9609,0.1258,7.8901,19.1396
+Shiva_Panchayatan_Temple,"Ours: landscape→heritage, L1 stage only",19.2152,0.8669,0.239,13.0357,31.3173
+Sujat_Prabha_Maha_Bihar,"Ours: landscape→heritage, L1 stage only",28.4462,0.9728,0.0961,7.1128,17.0007
+Ashok_stupa_Chaitya,Ours: landscape→heritage (full),24.2337,0.9206,0.142,9.7645,30.9204
+Bhagwati_Temple,Ours: landscape→heritage (full),25.009,0.9102,0.1102,8.4109,30.0805
+Ganesh_Mandir_Patan,Ours: landscape→heritage (full),26.8819,0.9523,0.122,7.7497,28.0214
+Hiranya_Varna_Mahavihar_Golden_Temple,Ours: landscape→heritage (full),24.6345,0.934,0.1571,9.0862,30.893
+Shiva_Panchayatan_Temple,Ours: landscape→heritage (full),18.8395,0.8414,0.2306,13.8088,37.7645
+Sujat_Prabha_Maha_Bihar,Ours: landscape→heritage (full),28.0491,0.9566,0.0985,7.3385,24.3451

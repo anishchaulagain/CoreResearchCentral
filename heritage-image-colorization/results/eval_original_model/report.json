@@ -1,0 +1,131 @@
+{
+  "n_images": 996,
+  "n_removed_grayscale_gt": 4,
+  "seed": 42,
+  "skip_first": 2000,
+  "resolution": 128,
+  "generator_loaded_via": "load_model",
+  "gt_colorfulness": 37.73273468017578,
+  "sanity": {
+    "raw_output_min": -0.130461648106575,
+    "raw_output_max": 0.999163806438446,
+    "raw_output_mean": 0.4376542270183563,
+    "fraction_clipped": 0.01939831265164826,
+    "ours_ms_per_image_gpu": 10.999497639606277,
+    "zhang_ms_per_image_cpu_dnn": 367.55262776072243
+  },
+  "fid": {
+    "Grayscale input": 60.2311,
+    "Zhang et al. [ECCV16]": 43.9152,
+    "Ours (cGAN U-Net)": 61.6804
+  },
+  "wilcoxon": {
+    "Ours vs Zhang et al. [ECCV16] | PSNR": {
+      "median_diff": -1.0531514426198925,
+      "p_value": 3.5069398522758626e-17
+    },
+    "Ours vs Zhang et al. [ECCV16] | SSIM": {
+      "median_diff": -0.01027593262266796,
+      "p_value": 3.858829222088929e-34
+    },
+    "Ours vs Zhang et al. [ECCV16] | LPIPS": {
+      "median_diff": 0.05017881095409393,
+      "p_value": 4.715884390165019e-65
+    },
+    "Ours vs Zhang et al. [ECCV16] | MAE": {
+      "median_diff": 0.007527620946186569,
+      "p_value": 1.027315893899037e-27
+    },
+    "Ours vs Zhang et al. [ECCV16] | MSE": {
+      "median_diff": 0.0010096942774348236,
+      "p_value": 1.6431015325389506e-16
+    },
+    "Ours vs Zhang et al. [ECCV16] | DeltaE2000": {
+      "median_diff": 1.8289498744511334,
+      "p_value": 3.8854755040552895e-29
+    },
+    "Ours vs Zhang et al. [ECCV16] | Colorfulness": {
+      "median_diff": -19.6917388199736,
+      "p_value": 1.6116605628228018e-153
+    },
+    "Ours vs Grayscale input | PSNR": {
+      "median_diff": -0.9167792391494061,
+      "p_value": 4.677823533988843e-52
+    },
+    "Ours vs Grayscale input | SSIM": {
+      "median_diff": -0.015067484162497091,
+      "p_value": 7.647303624399071e-120
+    },
+    "Ours vs Grayscale input | LPIPS": {
+      "median_diff": -0.007087983191013336,
+      "p_value": 0.06250993611919664
+    },
+    "Ours vs Grayscale input | MAE": {
+      "median_diff": 0.010131354565872407,
+      "p_value": 4.231926243240893e-93
+    },
+    "Ours vs Grayscale input | MSE": {
+      "median_diff": 0.0010318238928975622,
+      "p_value": 8.516647408529477e-42
+    },
+    "Ours vs Grayscale input | DeltaE2000": {
+      "median_diff": 2.6456167875901118,
+      "p_value": 5.705036768190406e-119
+    },
+    "Ours vs Grayscale input | Colorfulness": {
+      "median_diff": 16.73007147183823,
+      "p_value": 1.4935278405800435e-164
+    }
+  },
+  "summary": {
+    "Grayscale input": {
+      "PSNR_mean": 23.4028995762,
+      "PSNR_std": 4.6292809818,
+      "SSIM_mean": 0.9402942515,
+      "SSIM_std": 0.0570326262,
+      "LPIPS_mean": 0.213192448,
+      "LPIPS_std": 0.0936282128,
+      "MAE_mean": 0.0539265945,
+      "MAE_std": 0.0321556012,
+      "MSE_mean": 0.0077060459,
+      "MSE_std": 0.0098520327,
+      "DeltaE2000_mean": 10.5198106982,
+      "DeltaE2000_std": 4.2031313491,
+      "Colorfulness_mean": 0.0,
+      "Colorfulness_std": 0.0
+    },
+    "Zhang et al. [ECCV16]": {
+      "PSNR_mean": 23.2388797887,
+      "PSNR_std": 3.7688797049,
+      "SSIM_mean": 0.9328703876,
+      "SSIM_std": 0.0520137488,
+      "LPIPS_mean": 0.1554940939,
+      "LPIPS_std": 0.0813790411,
+      "MAE_mean": 0.0546372185,
+      "MAE_std": 0.0297387224,
+      "MSE_mean": 0.0072567906,
+      "MSE_std": 0.0094655011,
+      "DeltaE2000_mean": 11.0861654282,
+      "DeltaE2000_std": 4.6414524648,
+      "Colorfulness_mean": 39.8700441415,
+      "Colorfulness_std": 14.8401881961
+    },
+    "Ours (cGAN U-Net)": {
+      "PSNR_mean": 21.9807747421,
+      "PSNR_std": 3.9838692333,
+      "SSIM_mean": 0.920137641,
+      "SSIM_std": 0.0583709981,
+      "LPIPS_mean": 0.2156905234,
+      "LPIPS_std": 0.0946894065,
+      "MAE_mean": 0.0666072458,
+      "MAE_std": 0.0347086631,
+      "MSE_mean": 0.0097672226,
+      "MSE_std": 0.0117320383,
+      "DeltaE2000_mean": 13.5030672494,
+      "DeltaE2000_std": 5.0461403502,
+      "Colorfulness_mean": 18.1215190307,
+      "Colorfulness_std": 7.0753289799
+    }
+  },
+  "fid_note": "computed on CPU, 996 images, torchmetrics FrechetInceptionDistance(2048)"
+}

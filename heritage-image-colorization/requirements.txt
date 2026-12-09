@@ -1,0 +1,16 @@
+# Training and evaluation ran on Kaggle's Python GPU image (Nov 2026)
+numpy
+opencv-python
+torch
+torchvision
+scipy
+huggingface_hub     # HeritageNet download
+kagglehub           # landscape dataset download
+lpips
+torch-fidelity
+scikit-image
+pandas
+matplotlib
+tensorflow          # kit/v3_eval_orig.py only (earlier Keras cGAN)
+onnx                # onnx_model/export_onnx.py
+onnxruntime         # onnx_model/colorize.py, analysis/make_figures.py

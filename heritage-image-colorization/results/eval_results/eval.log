@@ -1,0 +1,23 @@
+
+=== heritage_test: 270 images ===
+                                         PSNR_mean  PSNR_std  SSIM_mean  SSIM_std  LPIPS_mean  LPIPS_std  DeltaE2000_mean  DeltaE2000_std  MAE_mean  MAE_std  Colorfulness_mean  Colorfulness_std
+method                                                                                                                                                                                           
+Grayscale input                            24.6711    5.4433     0.9354    0.0610      0.2046     0.0961           9.4952          4.5643    0.0490   0.0349             0.0000            0.0000
+Zhang et al. [ECCV16]                      22.1375    3.4071     0.9158    0.0532      0.1734     0.0765          11.5737          3.7807    0.0614   0.0285            41.0132           13.8711
+Original model (RGB, MSE-dominated)        23.6790    4.2256     0.9209    0.0583      0.1763     0.0802          10.1613          3.6913    0.0533   0.0276            19.1189            7.6201
+Landscape cGAN U-Net                       23.1095    3.7456     0.9104    0.0588      0.1698     0.0792          11.1029          4.3599    0.0534   0.0294            29.6555           12.7506
+Heritage-only cGAN U-Net                   23.9641    4.6078     0.9131    0.0620      0.1585     0.0791           9.8775          4.1600    0.0491   0.0293            29.7157           10.9439
+Ours: landscape→heritage, L1 stage only    25.0315    4.5894     0.9380    0.0539      0.1429     0.0768           8.9863          3.6943    0.0442   0.0262            22.9293           11.5831
+Ours: landscape→heritage (full)            24.0738    4.1940     0.9139    0.0583      0.1530     0.0727           9.7694          3.6223    0.0483   0.0269            31.0620           11.0704
+
+=== landscape_test: 996 images ===
+                                         PSNR_mean  PSNR_std  SSIM_mean  SSIM_std  LPIPS_mean  LPIPS_std  DeltaE2000_mean  DeltaE2000_std  MAE_mean  MAE_std  Colorfulness_mean  Colorfulness_std
+method                                                                                                                                                                                           
+Grayscale input                            23.4029    4.6293     0.9403    0.0570      0.2132     0.0936          10.5198          4.2031    0.0539   0.0322             0.0000            0.0000
+Zhang et al. [ECCV16]                      23.2389    3.7689     0.9329    0.0520      0.1555     0.0814          11.0862          4.6415    0.0546   0.0297            39.8700           14.8402
+Original model (RGB, MSE-dominated)        21.9808    3.9839     0.9201    0.0584      0.2157     0.0947          13.5031          5.0461    0.0666   0.0347            18.1215            7.0753
+Landscape cGAN U-Net                       25.1680    3.7894     0.9349    0.0495      0.1184     0.0634           8.7651          3.5334    0.0424   0.0231            33.3900           14.0633
+Heritage-only cGAN U-Net                   22.3529    3.6484     0.9097    0.0529      0.1837     0.0772          11.6231          4.1113    0.0578   0.0301            31.8799           13.2982
+Ours: landscape→heritage, L1 stage only    23.7636    4.0939     0.9376    0.0501      0.1523     0.0744          10.6049          4.1289    0.0520   0.0289            29.3740           16.5204
+Ours: landscape→heritage (full)            22.2931    3.5906     0.9039    0.0524      0.1879     0.0767          12.2469          4.1514    0.0598   0.0302            34.0131           13.1800
+EVAL DONE

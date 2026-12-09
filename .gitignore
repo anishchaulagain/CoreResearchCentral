@@ -1,0 +1,44 @@
+# papers (drafts, templates, builds) are kept locally in each project's paper/ folder, never committed
+*/paper/
+
+# secrets: Kaggle session proxy URLs carry auth tokens
+.env
+*.env
+.kernel_id
+kernel_id.txt
+
+# data (download with each project's script; never commit résumé text or annotation sheets)
+resume-duplicate-leakage/data/raw/
+**/data/raw/
+*.parquet
+original_merged_1432.csv
+resume-duplicate-leakage/annotation/*.xlsx
+resume-duplicate-leakage/annotation/E16a_sheet_*.csv
+resume-duplicate-leakage/annotation/_key_do_not_open_before_labelling/
+
+# run outputs, model weights and large archives
+nirnaya_outputs/
+kaggle_results/
+e1*_out/
+**/figures/*.png
+**/figures/*.pdf
+*.pt
+*.pth
+*.h5
+*.onnx
+*.caffemodel
+*.npz
+*.zip
+*.pkl
+heritage-image-colorization/kit/nepal/
+heritage-image-colorization/kaggle_sync/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# third-party baseline files (Zhang et al. release v2): download from the authors' repository
+heritage-image-colorization/kit/colorization_deploy_v2.prototxt
+heritage-image-colorization/kit/pts_in_hull.npy

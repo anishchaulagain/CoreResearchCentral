@@ -1,0 +1,58 @@
+{
+ "kNN (tuned)": [
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  }
+ ],
+ "Multinomial NB": [
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  }
+ ],
+ "Linear SVM": [
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  }
+ ]
+}

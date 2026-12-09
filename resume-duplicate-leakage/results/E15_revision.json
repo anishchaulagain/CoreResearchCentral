@@ -1,0 +1,37 @@
+{
+ "detector_agreement": {
+  "jaccard>=0.5": {
+   "minhash_pairs": 2418,
+   "also_cosine>=0.90": 2000,
+   "minhash_only": 418,
+   "share_of_cosine_pairs_found": 0.861
+  },
+  "jaccard>=0.7": {
+   "minhash_pairs": 1027,
+   "also_cosine>=0.90": 1006,
+   "minhash_only": 21,
+   "share_of_cosine_pairs_found": 0.4331
+  },
+  "jaccard>=0.8": {
+   "minhash_pairs": 510,
+   "also_cosine>=0.90": 509,
+   "minhash_only": 1,
+   "share_of_cosine_pairs_found": 0.2191
+  },
+  "cosine>=0.90_pairs": 2323,
+  "median_jaccard_of_cosine_pairs": 0.6709401709401709,
+  "median_cosine_of_minhash_only_pairs": 0.8732290863990784
+ },
+ "residual_overlap_main_benchmark": {
+  "share_of_test_resumes_with_jaccard>=0.5_partner_in_training_fold": 0.0064,
+  "per_fold": [
+   0.0049,
+   0.006,
+   0.0064,
+   0.0079,
+   0.0064
+  ]
+ },
+ "union_benchmark_records": 13221,
+ "cosine_benchmark_records_recomputed": 13300
+}

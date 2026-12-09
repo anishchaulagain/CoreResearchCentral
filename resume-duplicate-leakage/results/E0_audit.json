@@ -1,0 +1,82 @@
+{
+ "threshold": 0.9,
+ "per_corpus": {
+  "kaggle": {
+   "records": 932,
+   "fields": 25,
+   "exact_unique": 159,
+   "exact_dup_rate": 0.8294,
+   "near_dup_within_rate": 0.0,
+   "median_tokens": 318
+  },
+  "livecareer": {
+   "records": 2483,
+   "fields": 24,
+   "exact_unique": 2481,
+   "exact_dup_rate": 0.0008,
+   "near_dup_within_rate": 0.0097,
+   "median_tokens": 761
+  },
+  "resumeatlas": {
+   "records": 13369,
+   "fields": 43,
+   "exact_unique": 12065,
+   "exact_dup_rate": 0.0975,
+   "near_dup_within_rate": 0.157,
+   "median_tokens": 402
+  },
+  "inferenceprince": {
+   "records": 32292,
+   "fields": 52,
+   "exact_unique": 31496,
+   "exact_dup_rate": 0.0247,
+   "near_dup_within_rate": 0.1604,
+   "median_tokens": 667
+  },
+  "synthetic_llm": {
+   "records": 10159,
+   "fields": 45,
+   "exact_unique": 10159,
+   "exact_dup_rate": 0.0,
+   "near_dup_within_rate": 0.0,
+   "median_tokens": 388
+  }
+ },
+ "overlap_fraction": {
+  "kaggle": {
+   "kaggle": 0.0,
+   "livecareer": 0.0,
+   "resumeatlas": 0.0,
+   "inferenceprince": 0.005,
+   "synthetic_llm": 0.0
+  },
+  "livecareer": {
+   "kaggle": 0.0,
+   "livecareer": 0.0,
+   "resumeatlas": 0.0071,
+   "inferenceprince": 0.0787,
+   "synthetic_llm": 0.0
+  },
+  "resumeatlas": {
+   "kaggle": 0.0,
+   "livecareer": 0.0351,
+   "resumeatlas": 0.0,
+   "inferenceprince": 0.003,
+   "synthetic_llm": 0.0
+  },
+  "inferenceprince": {
+   "kaggle": 1.0,
+   "livecareer": 0.9996,
+   "resumeatlas": 0.0075,
+   "inferenceprince": 0.0,
+   "synthetic_llm": 0.0
+  },
+  "synthetic_llm": {
+   "kaggle": 0.0,
+   "livecareer": 0.0,
+   "resumeatlas": 0.0,
+   "inferenceprince": 0.0,
+   "synthetic_llm": 0.0
+  }
+ }
+}

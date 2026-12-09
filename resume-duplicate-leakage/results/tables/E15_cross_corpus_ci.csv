@@ -1,0 +1,13 @@
+train,test,model,fields,n_train,n_test,macro_f1,ci_low,ci_high
+livecareer,kaggle,svm,5,561,31,0.8931,0.7391,1.0
+livecareer,kaggle,knn,5,561,31,0.8341,0.6894,0.9463
+livecareer,resumeatlas,svm,21,2117,5553,0.689,0.677,0.7011
+livecareer,resumeatlas,knn,21,2117,5553,0.6157,0.603,0.6282
+kaggle,livecareer,svm,5,31,561,0.4589,0.4168,0.4969
+kaggle,livecareer,knn,5,31,561,0.2612,0.2258,0.2988
+kaggle,resumeatlas,svm,20,141,4840,0.7566,0.7424,0.7699
+kaggle,resumeatlas,knn,20,141,4840,0.6557,0.6401,0.6693
+resumeatlas,livecareer,svm,21,5553,2117,0.7048,0.6826,0.7235
+resumeatlas,livecareer,knn,21,5553,2117,0.5834,0.5588,0.6045
+resumeatlas,kaggle,svm,20,4840,141,0.9065,0.8498,0.9408
+resumeatlas,kaggle,knn,20,4840,141,0.8327,0.7507,0.881

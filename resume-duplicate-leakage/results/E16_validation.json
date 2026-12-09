@@ -1,0 +1,39 @@
+{
+ "chaining": {
+  "components_size_ge3": 187,
+  "docs_in_them": 875,
+  "components_with_a_pair_below_tau": 50,
+  "components_with_a_pair_below_0.70": 0,
+  "pairs_in_them": 2435,
+  "pair_share_below_tau": 0.23285420944558521,
+  "largest_component": 21,
+  "largest_component_min_cos": 0.7797806859016418
+ },
+ "greedy_benchmark_records": 13464,
+ "greedy_fields": 46,
+ "main_benchmark_records": 13224,
+ "greedy_scores": {
+  "Linear SVM": {
+   "accuracy": 0.7978,
+   "macro_f1": 0.7871
+  },
+  "Multinomial NB": {
+   "accuracy": 0.6614,
+   "macro_f1": 0.6294
+  },
+  "kNN (k=9, cosine)": {
+   "accuracy": 0.6533,
+   "macro_f1": 0.646
+  }
+ },
+ "annotation_pairs": 200,
+ "annotation_bands": {
+  "[0.80,0.85)": 30,
+  "[0.95,1.00)": 30,
+  "[0.90,0.95)": 30,
+  "[0.50,0.70)": 30,
+  "[0.70,0.80)": 30,
+  "[0.85,0.90)": 30,
+  "[0.30,0.50)": 20
+ }
+}

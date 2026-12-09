@@ -1,0 +1,136 @@
+{
+ "kNN (tuned)": [
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  }
+ ],
+ "Multinomial NB": [
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  },
+  {
+   "alpha": 0.01
+  }
+ ],
+ "Linear SVM": [
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  },
+  {
+   "C": 3
+  }
+ ],
+ "all-MiniLM-L6-v2+LR": [
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  }
+ ],
+ "all-MiniLM-L6-v2+kNN": [
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  }
+ ],
+ "bge-small-en-v1.5+LR": [
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  },
+  {
+   "C": 10
+  }
+ ],
+ "bge-small-en-v1.5+kNN": [
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  },
+  {
+   "n_neighbors": 15,
+   "weights": "distance"
+  }
+ ]
+}

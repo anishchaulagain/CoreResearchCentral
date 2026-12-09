@@ -1,0 +1,22 @@
+experiment,setting,model,n,fields,accuracy,macro_f1,macro_f1_sd
+E14a,"dirty, full",Linear SVM,16742,46,0.8328,0.8163,0.0061
+E14a,"dirty, full",Multinomial NB,16742,46,0.7319,0.7081,0.0053
+E14a,"dirty, full","kNN (k=9, cosine)",16742,46,0.7157,0.705,0.0078
+E14a,"dirty, size-matched",Linear SVM,13226,46,0.8235,0.8076,0.0036
+E14a,"dirty, size-matched",Multinomial NB,13226,46,0.722,0.6922,0.0087
+E14a,"dirty, size-matched","kNN (k=9, cosine)",13226,46,0.7116,0.7015,0.0069
+E14b,exact only,Linear SVM,14529,46,0.8232,0.8125,0.0074
+E14b,exact only,Multinomial NB,14529,46,0.6964,0.672,0.0036
+E14b,exact only,"kNN (k=9, cosine)",14529,46,0.6868,0.6815,0.0076
+E14b,tau=0.80,Linear SVM,12833,46,0.7933,0.7824,0.0131
+E14b,tau=0.80,Multinomial NB,12833,46,0.6528,0.6107,0.0109
+E14b,tau=0.80,"kNN (k=9, cosine)",12833,46,0.6471,0.6422,0.0123
+E14b,tau=0.85,Linear SVM,13075,46,0.8012,0.791,0.0022
+E14b,tau=0.85,Multinomial NB,13075,46,0.6615,0.6236,0.0052
+E14b,tau=0.85,"kNN (k=9, cosine)",13075,46,0.6515,0.6497,0.0054
+E14b,tau=0.90,Linear SVM,13300,46,0.8021,0.7914,0.0068
+E14b,tau=0.90,Multinomial NB,13300,46,0.6635,0.6289,0.0105
+E14b,tau=0.90,"kNN (k=9, cosine)",13300,46,0.6536,0.6481,0.0092
+E14b,tau=0.95,Linear SVM,13609,46,0.8101,0.7998,0.0049
+E14b,tau=0.95,Multinomial NB,13609,46,0.673,0.6408,0.0068
+E14b,tau=0.95,"kNN (k=9, cosine)",13609,46,0.6661,0.6643,0.0056

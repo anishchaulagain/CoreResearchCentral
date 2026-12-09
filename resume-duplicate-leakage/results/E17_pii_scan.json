@@ -1,0 +1,62 @@
+{
+  "Kaggle-962": {
+    "documents": 962,
+    "email": 0.0042,
+    "email_obfuscated": 0.0,
+    "phone": 0.0042,
+    "url": 0.0333,
+    "linkedin": 0.0042,
+    "address_cue": 0.0416,
+    "placeholder_city_state": 0.0,
+    "placeholder_company_name": 0.0062,
+    "any_direct_contact": 0.0083
+  },
+  "LiveCareer": {
+    "documents": 2484,
+    "email": 0.0076,
+    "email_obfuscated": 0.0,
+    "phone": 0.0354,
+    "url": 0.0399,
+    "linkedin": 0.0238,
+    "address_cue": 0.058,
+    "placeholder_city_state": 0.9509,
+    "placeholder_company_name": 0.9996,
+    "any_direct_contact": 0.0608
+  },
+  "ResumeAtlas": {
+    "documents": 13389,
+    "email": 0.0,
+    "email_obfuscated": 0.1344,
+    "phone": 0.8874,
+    "url": 0.0,
+    "linkedin": 0.1593,
+    "address_cue": 0.4197,
+    "placeholder_city_state": 0.0,
+    "placeholder_company_name": 0.0,
+    "any_direct_contact": 0.9314
+  },
+  "InferencePrince": {
+    "documents": 32481,
+    "email": 0.0,
+    "email_obfuscated": 0.0182,
+    "phone": 0.0835,
+    "url": 0.0,
+    "linkedin": 0.1455,
+    "address_cue": 0.0349,
+    "placeholder_city_state": 0.0,
+    "placeholder_company_name": 0.0784,
+    "any_direct_contact": 0.2207
+  },
+  "LLM-synthetic": {
+    "documents": 10174,
+    "email": 0.8944,
+    "email_obfuscated": 0.0,
+    "phone": 0.8929,
+    "url": 0.8832,
+    "linkedin": 0.8926,
+    "address_cue": 0.0117,
+    "placeholder_city_state": 0.0022,
+    "placeholder_company_name": 0.0032,
+    "any_direct_contact": 0.9033
+  }
+}

@@ -1,0 +1,7 @@
+setting,model,n,fields,macro_f1,macro_f1_sd
+TF-IDF cosine >= 0.90,Linear SVM,13300,46,0.7914,0.0068
+TF-IDF cosine >= 0.90,Multinomial NB,13300,46,0.6289,0.0105
+TF-IDF cosine >= 0.90,"kNN (k=9, cosine)",13300,46,0.6481,0.0092
+union: cosine >= 0.90 or Jaccard >= 0.5,Linear SVM,13221,46,0.7927,0.0091
+union: cosine >= 0.90 or Jaccard >= 0.5,Multinomial NB,13221,46,0.6277,0.0046
+union: cosine >= 0.90 or Jaccard >= 0.5,"kNN (k=9, cosine)",13221,46,0.6536,0.0052

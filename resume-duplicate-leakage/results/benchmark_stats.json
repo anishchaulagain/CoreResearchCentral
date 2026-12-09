@@ -1,0 +1,17 @@
+{
+ "raw_records": 16784,
+ "clusters": 13412,
+ "label_conflict_clusters": 181,
+ "clean_records": 13224,
+ "fields": 46,
+ "dropped_small_fields": {
+  "Hadoop": 7
+ },
+ "clean_by_source": {
+  "resumeatlas": 10609,
+  "livecareer": 2463,
+  "kaggle": 152
+ },
+ "dirty_records_same_fields": 16742,
+ "imbalance_ratio": 11.34
+}

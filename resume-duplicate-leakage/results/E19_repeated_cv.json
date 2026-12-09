@@ -1,0 +1,94 @@
+{
+ "split_seeds": [
+  42,
+  1,
+  2,
+  3,
+  4
+ ],
+ "folds": 5,
+ "clean_records": 13224,
+ "dirty_records": 16742,
+ "models": {
+  "Linear SVM": {
+   "clean_mean": 0.7927,
+   "clean_sd_over_splits": 0.0014,
+   "dirty_mean": 0.8171,
+   "dirty_sd_over_splits": 0.0022,
+   "inflation_per_split": {
+    "1": 2.911,
+    "2": 2.192,
+    "3": 2.05,
+    "4": 2.683,
+    "42": 2.372
+   },
+   "inflation_mean": 2.442,
+   "inflation_sd": 0.353,
+   "inflation_ci95": [
+    2.003,
+    2.88
+   ],
+   "inflation_min": 2.05
+  },
+  "Multinomial NB": {
+   "clean_mean": 0.6271,
+   "clean_sd_over_splits": 0.0014,
+   "dirty_mean": 0.7093,
+   "dirty_sd_over_splits": 0.0009,
+   "inflation_per_split": {
+    "1": 8.142,
+    "2": 8.007,
+    "3": 8.397,
+    "4": 8.345,
+    "42": 8.23
+   },
+   "inflation_mean": 8.224,
+   "inflation_sd": 0.157,
+   "inflation_ci95": [
+    8.03,
+    8.419
+   ],
+   "inflation_min": 8.007
+  },
+  "kNN (2024: k=5, Euclid)": {
+   "clean_mean": 0.6119,
+   "clean_sd_over_splits": 0.0037,
+   "dirty_mean": 0.6511,
+   "dirty_sd_over_splits": 0.0027,
+   "inflation_per_split": {
+    "1": 4.74,
+    "2": 3.326,
+    "3": 3.919,
+    "4": 3.621,
+    "42": 4.007
+   },
+   "inflation_mean": 3.923,
+   "inflation_sd": 0.53,
+   "inflation_ci95": [
+    3.265,
+    4.581
+   ],
+   "inflation_min": 3.326
+  },
+  "kNN (k=9, cosine)": {
+   "clean_mean": 0.6511,
+   "clean_sd_over_splits": 0.0023,
+   "dirty_mean": 0.7065,
+   "dirty_sd_over_splits": 0.0022,
+   "inflation_per_split": {
+    "1": 5.767,
+    "2": 4.964,
+    "3": 5.476,
+    "4": 5.845,
+    "42": 5.653
+   },
+   "inflation_mean": 5.541,
+   "inflation_sd": 0.351,
+   "inflation_ci95": [
+    5.105,
+    5.977
+   ],
+   "inflation_min": 4.964
+  }
+ }
+}

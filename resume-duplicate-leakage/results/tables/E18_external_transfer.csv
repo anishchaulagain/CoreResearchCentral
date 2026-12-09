@@ -1,0 +1,25 @@
+setting,model,n_train,n_test,fields,accuracy,macro_f1,ci_low,ci_high
+benchmark -> Djinni,Linear SVM,3563,5200,13,0.6981,0.7025,0.6908,0.7135
+benchmark -> Djinni,"kNN (k=9, cosine)",3563,5200,13,0.4615,0.4595,0.4455,0.4731
+benchmark -> Djinni,Multinomial NB,3563,5200,13,0.4706,0.466,0.4521,0.4784
+Djinni -> benchmark,Linear SVM,5200,3563,13,0.8313,0.8243,0.8115,0.8376
+Djinni -> benchmark,"kNN (k=9, cosine)",5200,3563,13,0.7847,0.7675,0.7531,0.7815
+Djinni -> benchmark,Multinomial NB,5200,3563,13,0.7701,0.7554,0.7404,0.7704
+benchmark in-domain (Djinni fields),Linear SVM,2850,3563,13,0.9349,0.9331,0.9243,0.9415
+benchmark in-domain (Djinni fields),"kNN (k=9, cosine)",2850,3563,13,0.8653,0.8583,0.8451,0.87
+benchmark in-domain (Djinni fields),Multinomial NB,2850,3563,13,0.8835,0.8763,0.8651,0.8875
+Djinni in-domain,Linear SVM,4160,5200,13,0.8738,0.8736,0.8643,0.8828
+Djinni in-domain,"kNN (k=9, cosine)",4160,5200,13,0.819,0.8158,0.8057,0.8257
+Djinni in-domain,Multinomial NB,4160,5200,13,0.8412,0.841,0.8312,0.8501
+benchmark -> JT-2020,Linear SVM,1329,2400,6,0.855,0.8519,0.8371,0.8644
+benchmark -> JT-2020,"kNN (k=9, cosine)",1329,2400,6,0.5692,0.5474,0.5267,0.5665
+benchmark -> JT-2020,Multinomial NB,1329,2400,6,0.7312,0.7254,0.7073,0.7424
+JT-2020 -> benchmark,Linear SVM,2400,1329,6,0.8683,0.8719,0.8544,0.8883
+JT-2020 -> benchmark,"kNN (k=9, cosine)",2400,1329,6,0.8202,0.8167,0.7955,0.8354
+JT-2020 -> benchmark,Multinomial NB,2400,1329,6,0.772,0.7775,0.7538,0.799
+benchmark in-domain (JT-2020 fields),Linear SVM,1063,1329,6,0.9436,0.9402,0.9273,0.9532
+benchmark in-domain (JT-2020 fields),"kNN (k=9, cosine)",1063,1329,6,0.8781,0.8733,0.8535,0.8915
+benchmark in-domain (JT-2020 fields),Multinomial NB,1063,1329,6,0.8864,0.8779,0.8595,0.8957
+JT-2020 in-domain,Linear SVM,1920,2400,6,0.9383,0.9384,0.9278,0.9479
+JT-2020 in-domain,"kNN (k=9, cosine)",1920,2400,6,0.8542,0.8538,0.8387,0.8679
+JT-2020 in-domain,Multinomial NB,1920,2400,6,0.8442,0.8457,0.8312,0.8594

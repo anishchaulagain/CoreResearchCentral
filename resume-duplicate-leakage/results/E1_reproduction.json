@@ -1,0 +1,17 @@
+{
+ "reproduced_test_accuracy": 0.8502,
+ "reproduced_train_accuracy": 0.9066,
+ "reproduced_weighted_f1": 0.8345,
+ "test_docs": 287,
+ "test_docs_with_exact_copy_in_train": 187,
+ "leak_rate": 0.6516,
+ "accuracy_on_leaked_test_docs": 0.9947,
+ "accuracy_on_unseen_test_docs": 0.58,
+ "unique_texts_in_original": 636,
+ "records_in_original": 1432,
+ "dedup_records": 625,
+ "honest_cv_accuracy_mean": 0.6784,
+ "honest_cv_accuracy_std": 0.0333,
+ "honest_cv_macro_f1_mean": 0.6625,
+ "honest_cv_macro_f1_std": 0.0844
+}

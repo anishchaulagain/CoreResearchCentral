@@ -1,0 +1,15 @@
+# normalise line endings in git; Windows checkouts still get CRLF where the editor wants it
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# binary files: never diff or convert
+*.docx binary
+*.npy binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# GitHub language statistics: count the code, not the notebooks' JSON or the templates
+*.ipynb linguist-generated
+templates/** linguist-vendored

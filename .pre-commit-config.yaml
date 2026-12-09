@@ -1,0 +1,22 @@
+# pip install pre-commit && pre-commit install      (then: pre-commit run --all-files)
+repos:
+  - repo: local
+    hooks:
+      - id: check-repo
+        name: repository guard (papers, data, weights, personal data, secrets)
+        entry: python tools/check_repo.py
+        language: system
+        pass_filenames: true
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ["--maxkb=5000"]
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: check-json
+      - id: detect-private-key
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff

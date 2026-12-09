@@ -1,0 +1,3 @@
+# list what the code imports; pin versions that matter for the results
+numpy
+pandas
